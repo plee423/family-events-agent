@@ -24,113 +24,9 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
-DTSTART;TZID=America/Los_Angeles:20261221T000000
-DTEND;TZID=America/Los_Angeles:20261222T000000
-DTSTAMP:20261221T174047Z
-UID:2046013a6e6ad2dd3f3f6b0ea2888f7e@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nIrvine Public Library has
-  modified hours: 10 a.m.–6 p.m.\\n\\nMore info: https://irvinepubliclibr
- ary.libcal.com/event/18267763
-URL:https://irvinepubliclibrary.libcal.com/event/18267763
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Modified Hours: 10 a.m.–6 p.m.
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Modified Hours: 10 a.m.–6 p.m.
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OPEN for Winter Break
-DTSTART;TZID=America/Los_Angeles:20261221T000000
-DTEND;TZID=America/Los_Angeles:20261222T235959
-DTSTAMP:20261221T174047Z
-UID:6b65d213bd563c5730165dd23cd2fe2a@family-events-agent
-SEQUENCE:0
-CATEGORIES:children,play,toddler,museum,family
-DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
- 0 months\\nCategory: Play & Games\\n\\nMore info: https://www.pretendcity.
- org/events/open-for-winter-break/
-LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
- \, 92618
-URL:https://www.pretendcity.org/events/open-for-winter-break/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: OPEN for Winter Break
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: OPEN for Winter Break
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Storytime & Craft Corner
-DTSTART;TZID=America/Los_Angeles:20261221T103000
-DTEND;TZID=America/Los_Angeles:20261221T113000
-DTSTAMP:20261221T174047Z
-UID:71c228dae12d99f7c5a5ce36346803a8@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
-DESCRIPTION:Organizer: OCPL - Rancho Santa Margarita Branch\\nCost: free\
- \nAges: 0-60 months\\nCategory: Storytime\\n\\nJoin us for stories\, music
- \, movement\, and fun. Craft corner will be held following storytime. Come
-  create with us and express your creativity!\n\nAll ages welcome.\\n\\nMor
- e info: https://ocpl.libcal.com/event/17707611
-LOCATION:Rancho Santa Margarita\, Rancho Santa Margarita
-URL:https://ocpl.libcal.com/event/17707611
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Storytime & Craft Corner
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Storytime & Craft Corner
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Book Grub Book Club
-DTSTART;TZID=America/Los_Angeles:20261221T154500
-DTEND;TZID=America/Los_Angeles:20261221T164500
-DTSTAMP:20261221T174047Z
-UID:7cf364dd8e3cce49dee4fa93ac66bf2c@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Book Discussions,Program
-DESCRIPTION:Organizer: OCPL - Aliso Viejo Branch\\nCost: free\\nAges: 0-60
-  months\\nCategory: Community\\n\\nJoin us for our monthly kids book club 
- for 4th-6th graders. We'll talk about what we liked\, what we didn't like
- \, and do a fun activity. Limited copies available while supplies last. Th
- is month we will be discussing Mabuhay! by Zachary Sterling. Visit the ser
- vice desk to grab your copy.\n\nFor mor information\, call 949-360-1730 or
-  email ocpl.alisoviejo@occr.ocgov.com\\n\\nMore info: https://ocpl.libcal.
- com/event/17142535
-LOCATION:Aliso Viejo\, Aliso Viejo
-URL:https://ocpl.libcal.com/event/17142535
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Book Grub Book Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Book Grub Book Club
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261222T000000
 DTEND;TZID=America/Los_Angeles:20261223T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:fad40e3575838ff7a0973d6c4c8d9130@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -154,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Seed Squad
 DTSTART;TZID=America/Los_Angeles:20261221T170000
 DTEND;TZID=America/Los_Angeles:20261221T180000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7fc224a5e2e60cd085f5aa46bd459b32@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -181,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Rom-Com Book Club
 DTSTART;TZID=America/Los_Angeles:20261221T173000
 DTEND;TZID=America/Los_Angeles:20261221T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c907264725090d2792074c7094d2766c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions
@@ -204,10 +100,37 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20261222T090000
+DTEND;TZID=America/Los_Angeles:20261222T100000
+DTSTAMP:20261222T153829Z
+UID:a4d7425433af8fbd76effeb6bda1a97f@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only.\nWe look forward to se
+ eing you at 10 a.m.!\\n\\nMore info: https://www.pretendcity.org/events/no
+ -early-entry-for-members-4/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-4/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Stories and Cookies with Mrs. Claus
 DTSTART;TZID=America/Los_Angeles:20261222T110000
 DTEND;TZID=America/Los_Angeles:20261222T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7c80e58233f7bef144e54f7b3706b537@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -238,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Morning Book Group
 DTSTART;TZID=America/Los_Angeles:20261222T103000
 DTEND;TZID=America/Los_Angeles:20261222T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:83068c6ad8f1d63f1b471f1fb81b7b1e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions
@@ -265,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Stay and Play
 DTSTART;TZID=America/Los_Angeles:20261222T103000
 DTEND;TZID=America/Los_Angeles:20261222T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:352d86771c135ec4dd45bde0eb5d23c4@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -292,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261223T000000
 DTEND;TZID=America/Los_Angeles:20261224T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b2ce51d3addc8966d140705344bb7656@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -316,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stuffed Animal Storytime & Sleepover
 DTSTART;TZID=America/Los_Angeles:20261222T173000
 DTEND;TZID=America/Los_Angeles:20261222T180000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:03799fd1e3edac68683d3d6e70850bda@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Storytime
@@ -343,7 +266,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] LEGO Build Day
 DTSTART;TZID=America/Los_Angeles:20261223T153000
 DTEND;TZID=America/Los_Angeles:20261223T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b6f1452764b1aa2cff681ebada74061c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -368,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Library Closed
 DTSTART;TZID=America/Los_Angeles:20261224T000000
 DTEND;TZID=America/Los_Angeles:20261225T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:76f79a4856cf12445665a58e76656d55@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -391,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Holiday Pretzel Rods
 DTSTART;TZID=America/Los_Angeles:20261223T160000
 DTEND;TZID=America/Los_Angeles:20261223T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:2efd22bda7452316ef31e1d1deaab01b@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Food Literacy,Program
@@ -419,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:CLOSED for Christmas Eve &#038\; Christmas Day
 DTSTART;TZID=America/Los_Angeles:20261224T000000
 DTEND;TZID=America/Los_Angeles:20261225T235959
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:3f7c1278d7309469db2c740e8e88812d@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -445,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Library Closed
 DTSTART;TZID=America/Los_Angeles:20261225T000000
 DTEND;TZID=America/Los_Angeles:20261226T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4e1025b69d68c43a5da48e742656a576@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -468,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:Sustainable Saturdays
 DTSTART;TZID=America/Los_Angeles:20261226T000000
 DTEND;TZID=America/Los_Angeles:20261226T235959
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7640ed8fc72349b937f6056e1a47d924@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -511,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20261226T110000
 DTEND;TZID=America/Los_Angeles:20261226T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b72aded9a937b6111e469dd4a228e5ec@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -537,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20261226T113000
 DTEND;TZID=America/Los_Angeles:20261226T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7b8885826a490714e78825376193020c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -560,28 +483,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:No Member&#8217\;s Early Entry
+SUMMARY:No Member’s Early Entry
 DTSTART;TZID=America/Los_Angeles:20261227T090000
 DTEND;TZID=America/Los_Angeles:20261227T100000
-DTSTAMP:20261221T174047Z
-UID:b711d3d110a8260061760d260d7ebdc2@family-events-agent
+DTSTAMP:20261222T153829Z
+UID:284949c060185801d5601118bf063076@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
 DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
- 0 months\\nCategory: Play & Games\\n\\nNo Member&#8217\;s Early Entry on S
- undays\\n\\nMore info: https://www.pretendcity.org/events/no-members-entry
- /2026-12-27/
+ 0 months\\nCategory: Play & Games\\n\\nNo Member’s Early Entry on Sunday
+ s\\n\\nMore info: https://www.pretendcity.org/events/no-members-early-entr
+ y-2/
 LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
  \, 92618
-URL:https://www.pretendcity.org/events/no-members-entry/2026-12-27/
+URL:https://www.pretendcity.org/events/no-members-early-entry-2/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: No Member&#8217\;s Early Entry
+DESCRIPTION:Tomorrow: No Member’s Early Entry
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: No Member&#8217\;s Early Entry
+DESCRIPTION:In 2 hours: No Member’s Early Entry
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -589,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261228T000000
 DTEND;TZID=America/Los_Angeles:20261229T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5a7001799789363fce70d69afbea7ca9@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -613,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:OPEN for Winter Break
 DTSTART;TZID=America/Los_Angeles:20261228T000000
 DTEND;TZID=America/Los_Angeles:20261229T235959
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a807040b4142bc6127d8249bc719690c@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -635,10 +558,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Member&#8217\;s Early Entry
+DTSTART;TZID=America/Los_Angeles:20261228T090000
+DTEND;TZID=America/Los_Angeles:20261228T100000
+DTSTAMP:20261222T153829Z
+UID:3f13d43099bb91b0758fcb10b98e0b48@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nNo Member&#8217\;s Early Entry on S
+ undays\\n\\nMore info: https://www.pretendcity.org/events/no-members-entry
+ -2026-12-13/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-members-entry-2026-12-13/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Member&#8217\;s Early Entry
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Member&#8217\;s Early Entry
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Cello with Chelsea
 DTSTART;TZID=America/Los_Angeles:20261228T140000
 DTEND;TZID=America/Los_Angeles:20261228T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7867821e2ebfb590d3b50a899b19b982@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Music,Program
@@ -665,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261229T000000
 DTEND;TZID=America/Los_Angeles:20261230T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:8d05c4b0ec39999e2fb81f4ff124f5a8@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -686,10 +635,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Member&#8217\;s Early Entry
+DTSTART;TZID=America/Los_Angeles:20261229T090000
+DTEND;TZID=America/Los_Angeles:20261229T100000
+DTSTAMP:20261222T153829Z
+UID:954acbd247e8099b9037e55c1f42a600@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nNo Member&#8217\;s Early Entry on S
+ undays\\n\\nMore info: https://www.pretendcity.org/events/no-members-entry
+ -2026-12-27/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-members-entry-2026-12-27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Member&#8217\;s Early Entry
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Member&#8217\;s Early Entry
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Felt Friends: Extras Edition!
 DTSTART;TZID=America/Los_Angeles:20261229T140000
 DTEND;TZID=America/Los_Angeles:20261229T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:91d603b4d20e342a2ba5ca6836fc3d3e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -718,7 +693,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261230T000000
 DTEND;TZID=America/Los_Angeles:20261231T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:57424d192f6bd202b9d9c37040ad815c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -742,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Modified Hours: 10 a.m.–6 p.m.
 DTSTART;TZID=America/Los_Angeles:20261231T000000
 DTEND;TZID=America/Los_Angeles:20270101T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:29ab4eb2abd818479d09036d4a5a12f1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -766,7 +741,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Fantasy Book Club
 DTSTART;TZID=America/Los_Angeles:20261230T173000
 DTEND;TZID=America/Los_Angeles:20261230T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c3df42b276da33c1f0ddc1e9a0fbc034@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions
@@ -791,7 +766,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family BINGO
 DTSTART;TZID=America/Los_Angeles:20261230T173000
 DTEND;TZID=America/Los_Angeles:20261230T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:12864a03bcb442ec8d6b6250e6a32f2c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games / Gaming,Program
@@ -815,10 +790,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year&#8217\;s Eve Around the World
-DTSTART;TZID=America/Los_Angeles:20261231T094000
-DTEND;TZID=America/Los_Angeles:20261231T094000
-DTSTAMP:20261221T174047Z
-UID:9c4b3aaaf07ffa4ca17dd06ad8b3060b@family-events-agent
+DTSTART;TZID=America/Los_Angeles:20261231T100000
+DTEND;TZID=America/Los_Angeles:20261231T150000
+DTSTAMP:20261222T153829Z
+UID:020bcbd472bda9a32eda4e2624ef6972@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
 DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
@@ -827,13 +802,13 @@ DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
  y! Enjoy festive activities\, cultural traditions\, music and more as we c
  ount down to 2027. together. Don’t forget to wear your sparkly Happy 202
  6 gear!\nConfetti Drops:  \n\n 9:40am Celebrate with Thailand *Members 
- only \n\n\n12pm Celebrate with Pakistan \n\n\n2:00pm Celebrate with Gree
- ce\n\nEach countdown will include festive music\, dancing\, and a burst of
-  colorful confetti to welcome the New Year!\nPretend City Children’s Mus
- eum closes at 3:00 PM.\nSpace is limited! Book your tickets now\; this pro
- gram is included in museum admission. \n* Activities and times subject to
-  change.\\n\\nMore info: https://www.pretendcity.org/events/new-years-eve-
- around-the-world-2/
+ only\n12pm Celebrate with Pakistan\n2:00pm Celebrate with Greece\n\nEach c
+ ountdown will include festive music\, dancing\, and a burst of colorful co
+ nfetti to welcome the New Year!\nPretend City Children’s Museum closes a
+ t 3:00 PM.\nThis event sells out quickly\, so grab your tickets early! Boo
+ k your tickets now\; this program is included in museum admission. \n* Ac
+ tivities and times subject to change.\\n\\nMore info: https://www.pretendc
+ ity.org/events/new-years-eve-around-the-world-2/
 LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
  \, 92618
 URL:https://www.pretendcity.org/events/new-years-eve-around-the-world-2/
@@ -852,7 +827,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Dance Party!
 DTSTART;TZID=America/Los_Angeles:20261231T103000
 DTEND;TZID=America/Los_Angeles:20261231T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5c2b618e82f9951ddc391396ce35330c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Dance,Music
@@ -879,7 +854,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Wiggle & Grooves Party
 DTSTART;TZID=America/Los_Angeles:20261231T110000
 DTEND;TZID=America/Los_Angeles:20261231T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:54e5dfc22dee50c5a72710d4c8388275@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -905,7 +880,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Noon Years Eve Dance Party
 DTSTART;TZID=America/Los_Angeles:20261231T111500
 DTEND;TZID=America/Los_Angeles:20261231T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c9323c2381d20fc233a97ec3078d10c2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Dance,Program,Special Eve
@@ -932,7 +907,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Noon Years Eve Party
 DTSTART;TZID=America/Los_Angeles:20261231T113000
 DTEND;TZID=America/Los_Angeles:20261231T123000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:dd045645edb6d86d8bb179eafa10e64a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Spec
@@ -959,7 +934,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Noon Year's Eve Family Storytime
 DTSTART;TZID=America/Los_Angeles:20261231T113000
 DTEND;TZID=America/Los_Angeles:20261231T123000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a481c17284d97fd4146a234e0011ef2e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Storytime
@@ -987,7 +962,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Library Closed
 DTSTART;TZID=America/Los_Angeles:20270101T000000
 DTEND;TZID=America/Los_Angeles:20270102T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:78b1fd101a80394edec0260fd85171b9@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -1010,7 +985,7 @@ BEGIN:VEVENT
 SUMMARY:CLOSED for New Years Day
 DTSTART;TZID=America/Los_Angeles:20270101T000000
 DTEND;TZID=America/Los_Angeles:20270101T235959
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:bb865d14bc157a27f9af315ea73b2d0d@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -1038,7 +1013,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Take-home Crafternoon
 DTSTART;TZID=America/Los_Angeles:20270102T090000
 DTEND;TZID=America/Los_Angeles:20270102T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:84209623984e0ebf748d99629d423d19@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -1063,7 +1038,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Crafty Adults: Rustic Twig Craft
 DTSTART;TZID=America/Los_Angeles:20270102T140000
 DTEND;TZID=America/Los_Angeles:20270102T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a86c3c1b537367722b8b46e9a01656f0@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -1087,10 +1062,37 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270103T090000
+DTEND;TZID=America/Los_Angeles:20270103T100000
+DTSTAMP:20261222T153829Z
+UID:d3b8115e6ea7985da9f5844504aa09c3@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on Sundays.\nWe look forward to seeing you at 10 a.m.!\\n\\nMore info: h
+ ttps://www.pretendcity.org/events/no-early-entry-for-members-5/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-5/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Storytime Sundays
 DTSTART;TZID=America/Los_Angeles:20270103T110000
 DTEND;TZID=America/Los_Angeles:20270103T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:0ae8c91f9e3faff460ed23f8faceaf5c@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -1124,7 +1126,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] ESL Cafe: Conversation Club
 DTSTART;TZID=America/Los_Angeles:20270103T150000
 DTEND;TZID=America/Los_Angeles:20270103T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e36b0cb40fa34a5afe8a6c5ec79b85d0@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,English Language Learning
@@ -1149,39 +1151,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Toddler Storytime
-DTSTART;TZID=America/Los_Angeles:20270104T103000
-DTEND;TZID=America/Los_Angeles:20270104T110000
-DTSTAMP:20261221T174047Z
-UID:8ec20055b1030e6703c30171a9efff21@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Storytime
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet those wiggles out in 
- this fun and energetic storytime just for toddlers! Explore playful storie
- s\, upbeat songs\, and lots of movement to spark curiosity and build early
-  literacy skills. A joyful time for toddlers and their caregivers to learn
-  and play together! Space is limited and available on a first-come\, first
- -serve basis. Ages 18 months to 36 months & caregivers.\\n\\nMore info: ht
- tps://irvinepubliclibrary.libcal.com/event/17979023
-LOCATION:University Park Library Community Room \, University Park Library
-URL:https://irvinepubliclibrary.libcal.com/event/17979023
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Toddler Storytime
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Toddler Storytime
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Baby/Toddler Storytime and Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270104T103000
 DTEND;TZID=America/Los_Angeles:20270104T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:00cc4cd6c610241bc5a9d862a83a7043@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
@@ -1207,7 +1180,36 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Toddler Storytime
 DTSTART;TZID=America/Los_Angeles:20270104T103000
 DTEND;TZID=America/Los_Angeles:20270104T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
+UID:8ec20055b1030e6703c30171a9efff21@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet those wiggles out in 
+ this fun and energetic storytime just for toddlers! Explore playful storie
+ s\, upbeat songs\, and lots of movement to spark curiosity and build early
+  literacy skills. A joyful time for toddlers and their caregivers to learn
+  and play together! Space is limited and available on a first-come\, first
+ -serve basis. Ages 18 months to 36 months & caregivers.\\n\\nMore info: ht
+ tps://irvinepubliclibrary.libcal.com/event/17979023
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17979023
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Toddler Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Toddler Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Toddler Storytime
+DTSTART;TZID=America/Los_Angeles:20270104T103000
+DTEND;TZID=America/Los_Angeles:20270104T110000
+DTSTAMP:20261222T153829Z
 UID:8fa70017ffeebe8b3f3d436b79dd69bc@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1236,7 +1238,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Craft Corner
 DTSTART;TZID=America/Los_Angeles:20270104T103000
 DTEND;TZID=America/Los_Angeles:20270104T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:95b6393adf5cb5d5af696b00f06e82bd@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
@@ -1262,7 +1264,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Bilingual Spanish Storytime
 DTSTART;TZID=America/Los_Angeles:20270104T111500
 DTEND;TZID=America/Los_Angeles:20270104T114500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b6df3ed38d97e763c1b44be6582080af@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Bilingual,Program,Storyti
@@ -1290,7 +1292,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Preschool Storytime
 DTSTART;TZID=America/Los_Angeles:20270104T113000
 DTEND;TZID=America/Los_Angeles:20270104T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ecd8c043d75d627cad23e7cbd6202d30@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1319,7 +1321,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Fun with Colors
 DTSTART;TZID=America/Los_Angeles:20270104T114500
 DTEND;TZID=America/Los_Angeles:20270104T121500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:973ef1269d0c017a6536cbc57aa72018@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -1345,7 +1347,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Chess Afternoons
 DTSTART;TZID=America/Los_Angeles:20270104T160000
 DTEND;TZID=America/Los_Angeles:20270104T164500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5f14d04ec03361d25d90a9c23d05c966@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games
@@ -1371,7 +1373,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] STEAM Explorers
 DTSTART;TZID=America/Los_Angeles:20270104T160000
 DTEND;TZID=America/Los_Angeles:20270104T164500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:1ae397f2f8eea7f1681d59d08e417cd1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,STEAM
@@ -1398,7 +1400,7 @@ BEGIN:VEVENT
 SUMMARY:CLOSED FOR MUSEUM REFRESH
 DTSTART;TZID=America/Los_Angeles:20270105T000000
 DTEND;TZID=America/Los_Angeles:20270107T235959
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:0f5bf2d6e47d5fe0b21e9b2beed34a36@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -1426,7 +1428,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Pajama Storytime
 DTSTART;TZID=America/Los_Angeles:20270104T180000
 DTEND;TZID=America/Los_Angeles:20270104T184500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:345abee1eb1cf6899e47fcee04b2805f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1453,7 +1455,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Create-It-Yourself: Vision Boards and Punch Cards
 DTSTART;TZID=America/Los_Angeles:20270104T180000
 DTEND;TZID=America/Los_Angeles:20270104T190000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e0e885a96c8bd3e105c86ed1053eb872@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Crafts
@@ -1477,38 +1479,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Preschool Storytime
-DTSTART;TZID=America/Los_Angeles:20270105T103000
-DTEND;TZID=America/Los_Angeles:20270105T110000
-DTSTAMP:20261221T174047Z
-UID:f72667840b5165bf5ecda23a39fac616@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Storytime
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet your little one ready
-  for Kindergarten! Enjoy delightful stories\, lively songs\, and playful m
- ovements that build early literacy\, language\, and social skills while sp
- arking a love of books and learning along the way. Space is limited and av
- ailable on a first-come\, first-serve basis. Ages 3-5 & caregivers.\\n\\nM
- ore info: https://irvinepubliclibrary.libcal.com/event/17979356
-LOCATION:University Park Library Community Room \, University Park Library
-URL:https://irvinepubliclibrary.libcal.com/event/17979356
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Preschool Storytime
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Preschool Storytime
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Bilingual English/Chinese Storytime
 DTSTART;TZID=America/Los_Angeles:20270105T103000
 DTEND;TZID=America/Los_Angeles:20270105T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:0bdbe70e6aca423bf87c15f730c43e93@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
@@ -1534,7 +1508,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Play and Learn
 DTSTART;TZID=America/Los_Angeles:20270105T103000
 DTEND;TZID=America/Los_Angeles:20270105T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:3f300e69d882ae3fbbb6a7c3526019e8@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -1558,10 +1532,38 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Preschool Storytime
+DTSTART;TZID=America/Los_Angeles:20270105T103000
+DTEND;TZID=America/Los_Angeles:20270105T110000
+DTSTAMP:20261222T153829Z
+UID:f72667840b5165bf5ecda23a39fac616@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet your little one ready
+  for Kindergarten! Enjoy delightful stories\, lively songs\, and playful m
+ ovements that build early literacy\, language\, and social skills while sp
+ arking a love of books and learning along the way. Space is limited and av
+ ailable on a first-come\, first-serve basis. Ages 3-5 & caregivers.\\n\\nM
+ ore info: https://irvinepubliclibrary.libcal.com/event/17979356
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17979356
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Preschool Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Preschool Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270105T103000
 DTEND;TZID=America/Los_Angeles:20270105T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:14a2e1fbc99c5cf9c9c297b38044c089@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1589,7 +1591,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Craft Corner
 DTSTART;TZID=America/Los_Angeles:20270105T103000
 DTEND;TZID=America/Los_Angeles:20270105T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:341623591f21f45d09d4fac3a3080f58@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
@@ -1615,7 +1617,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Art Journaling Meetup: A Monthly Open Studio
 DTSTART;TZID=America/Los_Angeles:20270105T110000
 DTEND;TZID=America/Los_Angeles:20270105T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:fdf948869da447aae7000c9caf3503dd@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Culture,Workshop
@@ -1643,7 +1645,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Kitchen Confidence
 DTSTART;TZID=America/Los_Angeles:20270105T113000
 DTEND;TZID=America/Los_Angeles:20270105T130000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:d1c61e14bcf7f7c5898143c218c51fd4@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Food Literacy,Program
@@ -1672,7 +1674,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270105T153000
 DTEND;TZID=America/Los_Angeles:20270105T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:14919d2fb07c6e30bb188125fd5e8f2d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -1698,7 +1700,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270105T160000
 DTEND;TZID=America/Los_Angeles:20270105T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:d510c36836af43f14c95b4e0f373c12a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -1724,7 +1726,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] STEAM Explorers
 DTSTART;TZID=America/Los_Angeles:20270105T160000
 DTEND;TZID=America/Los_Angeles:20270105T164500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5e9b9a12347fa02e9741d6634925c261@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,STEAM
@@ -1750,7 +1752,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] First Tuesday Book Broup
 DTSTART;TZID=America/Los_Angeles:20270105T173000
 DTEND;TZID=America/Los_Angeles:20270105T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ff962affe3d46b15b466ea522606df68@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions
@@ -1772,10 +1774,63 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Bilingual Storytime (English/Spanish)
+DTSTART;TZID=America/Los_Angeles:20270106T103000
+DTEND;TZID=America/Los_Angeles:20270106T110000
+DTSTAMP:20261222T153829Z
+UID:c6fc83414b9d6c02f78cd9963f9d135c@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nJoin us every Wednesday at 10:30 am for a fu
+ n mix of Spanish and English stories and songs. Acompáñenos cada miérco
+ les a las 10:30 am para una divertida mezcla de cuentos y canciones en esp
+ añol y inglés.\\n\\nMore info: https://ocpl.libcal.com/event/18252005
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18252005
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bilingual Storytime (English/Spanish)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Bilingual Storytime (English/Spanish)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Family Storytime and Craft
+DTSTART;TZID=America/Los_Angeles:20270106T103000
+DTEND;TZID=America/Los_Angeles:20270106T113000
+DTSTAMP:20261222T153829Z
+UID:509564c3f37be49e4d7c7ce620870ca0@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Stor
+ ytime
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: Storytime\\n\\nJoin us for an early literacy program for f
+ amilies with children ages 0-8 years old. We will read books\, sing songs
+ \, and do a fun\, simple craft. No registration required. While supplies l
+ ast.\\n\\nMore info: https://ocpl.libcal.com/event/17901653
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17901653
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Family Storytime and Craft
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Family Storytime and Craft
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270106T103000
 DTEND;TZID=America/Los_Angeles:20270106T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a6bc622cec132993a40ca5945ff49453@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1800,36 +1855,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Bilingual Storytime (English/Spanish)
-DTSTART;TZID=America/Los_Angeles:20270106T103000
-DTEND;TZID=America/Los_Angeles:20270106T110000
-DTSTAMP:20261221T174047Z
-UID:c6fc83414b9d6c02f78cd9963f9d135c@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
-DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
- hs\\nCategory: Storytime\\n\\nJoin us every Wednesday at 10:30 am for a fu
- n mix of Spanish and English stories and songs. Acompáñenos cada miérco
- les a las 10:30 am para una divertida mezcla de cuentos y canciones en esp
- añol y inglés.\\n\\nMore info: https://ocpl.libcal.com/event/18252005
-LOCATION:Tustin\, Tustin
-URL:https://ocpl.libcal.com/event/18252005
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bilingual Storytime (English/Spanish)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Bilingual Storytime (English/Spanish)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270106T103000
 DTEND;TZID=America/Los_Angeles:20270106T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e218a5147a9b58ae4529e7dbcd9b9b10@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1854,37 +1883,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Storytime and Craft
-DTSTART;TZID=America/Los_Angeles:20270106T103000
-DTEND;TZID=America/Los_Angeles:20270106T113000
-DTSTAMP:20261221T174047Z
-UID:509564c3f37be49e4d7c7ce620870ca0@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Stor
- ytime
-DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
- ths\\nCategory: Storytime\\n\\nJoin us for an early literacy program for f
- amilies with children ages 0-8 years old. We will read books\, sing songs
- \, and do a fun\, simple craft. No registration required. While supplies l
- ast.\\n\\nMore info: https://ocpl.libcal.com/event/17901653
-LOCATION:El Toro\, El Toro
-URL:https://ocpl.libcal.com/event/17901653
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Storytime and Craft
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Storytime and Craft
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Preschool Storytime
 DTSTART;TZID=America/Los_Angeles:20270106T103000
 DTEND;TZID=America/Los_Angeles:20270106T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:6e68f789e0105892b0556dccf1d3ab7f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1912,7 +1914,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Music & Movement Storytime
 DTSTART;TZID=America/Los_Angeles:20270106T110000
 DTEND;TZID=America/Los_Angeles:20270106T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:06498dd193a174adf485d744a8881c01@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -1938,7 +1940,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270106T113000
 DTEND;TZID=America/Los_Angeles:20270106T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:36c1b113053b64c4fa7aecbea91f151c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -1964,7 +1966,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] BINGO!
 DTSTART;TZID=America/Los_Angeles:20270106T153000
 DTEND;TZID=America/Los_Angeles:20270106T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:67ccebc35f0bd72b85998c1a9aa29c8d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games / Gaming,Program,Su
@@ -1992,7 +1994,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Felt Friends
 DTSTART;TZID=America/Los_Angeles:20270106T160000
 DTEND;TZID=America/Los_Angeles:20270106T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:656dc7fd71583fb6530bed4df917823d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -2022,7 +2024,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Rustic Twig Craft
 DTSTART;TZID=America/Los_Angeles:20270106T173000
 DTEND;TZID=America/Los_Angeles:20270106T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ac2cb8a9e783d125f799261cffe1c7ae@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY
@@ -2048,7 +2050,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Create-It-Yourself: Paint Tote Bags
 DTSTART;TZID=America/Los_Angeles:20270106T180000
 DTEND;TZID=America/Los_Angeles:20270106T190000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:662ff670d023243702d030030f1d8eda@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Crafts
@@ -2076,7 +2078,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Sensory Play and Learn
 DTSTART;TZID=America/Los_Angeles:20270107T103000
 DTEND;TZID=America/Los_Angeles:20270107T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:af02c581c7a540d58ed0db4cc7b9e224@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Sensory Friendly
@@ -2103,7 +2105,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Toddler Storytime
 DTSTART;TZID=America/Los_Angeles:20270107T103000
 DTEND;TZID=America/Los_Angeles:20270107T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7e983a23355037d4d973b746d3d88c5f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2132,7 +2134,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Dance Party!
 DTSTART;TZID=America/Los_Angeles:20270107T103000
 DTEND;TZID=America/Los_Angeles:20270107T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ca814b28f941d340991463a30de6ff2f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Dance,Music
@@ -2159,7 +2161,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Music & Movement Storytime
 DTSTART;TZID=America/Los_Angeles:20270107T110000
 DTEND;TZID=America/Los_Angeles:20270107T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b100d14ea308a8cf4e6a0245690c24bf@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
@@ -2184,7 +2186,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Kindergarten Readiness Storytime
 DTSTART;TZID=America/Los_Angeles:20270107T110000
 DTEND;TZID=America/Los_Angeles:20270107T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:15331b00f9396f7b7026d94c912f4220@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2210,7 +2212,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270107T113000
 DTEND;TZID=America/Los_Angeles:20270107T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:85ebe22609c20ae8b6bfacdeaeaa1482@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -2233,37 +2235,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] STEAM Explorers
-DTSTART;TZID=America/Los_Angeles:20270107T160000
-DTEND;TZID=America/Los_Angeles:20270107T164500
-DTSTAMP:20261221T174047Z
-UID:ec23640279e8f3f205b7fdf580e6ae1b@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,STEAM
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nCome hang out at our afte
- rschool STEAM explorers' program with friends! No registration required. S
- pace is limited and available on a first come\, first serve basis\, grades
-  K-4.\\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/1798395
- 4
-LOCATION:University Park Library Community Room \, University Park Library
-URL:https://irvinepubliclibrary.libcal.com/event/17983954
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: STEAM Explorers
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: STEAM Explorers
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] ESL Conversation Group
 DTSTART;TZID=America/Los_Angeles:20270107T160000
 DTEND;TZID=America/Los_Angeles:20270107T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ba839ccccc7f7a946374047f77a4ab56@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,English Language Learning
@@ -2287,10 +2262,37 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] STEAM Explorers
+DTSTART;TZID=America/Los_Angeles:20270107T160000
+DTEND;TZID=America/Los_Angeles:20270107T164500
+DTSTAMP:20261222T153829Z
+UID:ec23640279e8f3f205b7fdf580e6ae1b@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,STEAM
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nCome hang out at our afte
+ rschool STEAM explorers' program with friends! No registration required. S
+ pace is limited and available on a first come\, first serve basis\, grades
+  K-4.\\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/1798395
+ 4
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17983954
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: STEAM Explorers
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: STEAM Explorers
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cooking in the City
 DTSTART;TZID=America/Los_Angeles:20270108T110000
 DTEND;TZID=America/Los_Angeles:20270108T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4ddd0c6dfcbee4045f9bfa00f718bd25@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -2323,7 +2325,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Spanish Storytime
 DTSTART;TZID=America/Los_Angeles:20270108T110000
 DTEND;TZID=America/Los_Angeles:20270108T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b389ba3dc47365903b0faa6dc1ad795f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2349,7 +2351,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] El Toro Book Group
 DTSTART;TZID=America/Los_Angeles:20270108T130000
 DTEND;TZID=America/Los_Angeles:20270108T140000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:d95f88ffc8f7af9805cc3cb40545a528@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions,Program
@@ -2375,7 +2377,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Reader's Choice Book Group
 DTSTART;TZID=America/Los_Angeles:20270108T140000
 DTEND;TZID=America/Los_Angeles:20270108T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:046ab5d03d607e50042b2a7678202506@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions,Program
@@ -2401,7 +2403,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Lego Block Party
 DTSTART;TZID=America/Los_Angeles:20270108T153000
 DTEND;TZID=America/Los_Angeles:20270108T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:1a71835272c116c1f00bfc3eff195eb1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
@@ -2428,7 +2430,7 @@ BEGIN:VEVENT
 SUMMARY:STEM Up to the Challenge
 DTSTART;TZID=America/Los_Angeles:20270109T110000
 DTEND;TZID=America/Los_Angeles:20270109T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:005b44f1a9fc1faebbc02a175e6894da@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -2458,7 +2460,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20270109T090000
 DTEND;TZID=America/Los_Angeles:20270109T093000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:bf2a58e8a3d3d00febacea7bad86a33a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2483,7 +2485,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Craft Time with Assisteens
 DTSTART;TZID=America/Los_Angeles:20270109T093000
 DTEND;TZID=America/Los_Angeles:20270109T123000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:759cdd65d4b19299280291a0474946cd@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Family
@@ -2506,10 +2508,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Lego Challenge
+DTSTART;TZID=America/Los_Angeles:20270109T103000
+DTEND;TZID=America/Los_Angeles:20270109T113000
+DTSTAMP:20261222T153829Z
+UID:b3120ff172a436eee13a9fbd5efdde2c@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: STEM\\n\\nBring your family and friends to the library and
+  complete the weekly Lego Challenge! How many challenge cards can you comp
+ lete?\n\nNo registration required. All materials provided. While supplies 
+ last.\\n\\nMore info: https://ocpl.libcal.com/event/17901688
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17901688
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Lego Challenge
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Lego Challenge
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20270109T103000
 DTEND;TZID=America/Los_Angeles:20270109T111500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:8151deead11aa273b5306ba3da4c23a7@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Family,Storytime
@@ -2534,36 +2562,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Lego Challenge
-DTSTART;TZID=America/Los_Angeles:20270109T103000
-DTEND;TZID=America/Los_Angeles:20270109T113000
-DTSTAMP:20261221T174047Z
-UID:b3120ff172a436eee13a9fbd5efdde2c@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
-DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
- ths\\nCategory: STEM\\n\\nBring your family and friends to the library and
-  complete the weekly Lego Challenge! How many challenge cards can you comp
- lete?\n\nNo registration required. All materials provided. While supplies 
- last.\\n\\nMore info: https://ocpl.libcal.com/event/17901688
-LOCATION:El Toro\, El Toro
-URL:https://ocpl.libcal.com/event/17901688
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Lego Challenge
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Lego Challenge
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20270109T110000
 DTEND;TZID=America/Los_Angeles:20270109T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:69c9c8f6470f33a101b588400649f9f5@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2589,7 +2591,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270109T113000
 DTEND;TZID=America/Los_Angeles:20270109T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ab12d55e2f7bec978b61ae2ba74d6e0a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -2615,7 +2617,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] BARK! Read to a Dog
 DTSTART;TZID=America/Los_Angeles:20270109T140000
 DTEND;TZID=America/Los_Angeles:20270109T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7557dc71b4d31c35d1d08e868c65e7de@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Read to a Dog
@@ -2641,7 +2643,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] HEA Book Club
 DTSTART;TZID=America/Los_Angeles:20270109T143000
 DTEND;TZID=America/Los_Angeles:20270109T153000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:cf57254a339d1daae36660b63375a765@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Discussions,Program
@@ -2668,10 +2670,38 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270110T090000
+DTEND;TZID=America/Los_Angeles:20270110T100000
+DTSTAMP:20261222T153829Z
+UID:9e66e6878757086d49af0a8a46cd8691@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on Sundays.\nWe look forward to seeing you at 10 a.m.!\\n\\nMore info: h
+ ttps://www.pretendcity.org/events/no-early-entry-for-members-5/2027-01-10/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-5/2027-0
+ 1-10/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ballet Workshop with Pryntsev Ballet Academy
 DTSTART;TZID=America/Los_Angeles:20270110T143000
 DTEND;TZID=America/Los_Angeles:20270110T143000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:1c3cb51efd721934cb9ae8d4dbc42614@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -2704,7 +2734,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Sunday Singalong and Stories
 DTSTART;TZID=America/Los_Angeles:20270110T103000
 DTEND;TZID=America/Los_Angeles:20270110T111500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:37451a48088e25dc78da81bb1168a431@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Music
@@ -2731,7 +2761,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] ESL Cafe: Conversation Club
 DTSTART;TZID=America/Los_Angeles:20270110T150000
 DTEND;TZID=America/Los_Angeles:20270110T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:352686e9763bf1e3543a61433d377b62@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,English Language Learning
@@ -2756,39 +2786,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Toddler Storytime
-DTSTART;TZID=America/Los_Angeles:20270111T103000
-DTEND;TZID=America/Los_Angeles:20270111T110000
-DTSTAMP:20261221T174047Z
-UID:45255176e73be17abd9f73384cca0cea@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Storytime
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet those wiggles out in 
- this fun and energetic storytime just for toddlers! Explore playful storie
- s\, upbeat songs\, and lots of movement to spark curiosity and build early
-  literacy skills. A joyful time for toddlers and their caregivers to learn
-  and play together! Space is limited and available on a first-come\, first
- -serve basis. Ages 18 months to 36 months & caregivers.\\n\\nMore info: ht
- tps://irvinepubliclibrary.libcal.com/event/17979024
-LOCATION:University Park Library Community Room \, University Park Library
-URL:https://irvinepubliclibrary.libcal.com/event/17979024
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Toddler Storytime
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Toddler Storytime
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Baby/Toddler Storytime and Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270111T103000
 DTEND;TZID=America/Los_Angeles:20270111T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:2df9f8b04104e514bfb738856f7e972d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
@@ -2814,7 +2815,36 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Toddler Storytime
 DTSTART;TZID=America/Los_Angeles:20270111T103000
 DTEND;TZID=America/Los_Angeles:20270111T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
+UID:45255176e73be17abd9f73384cca0cea@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet those wiggles out in 
+ this fun and energetic storytime just for toddlers! Explore playful storie
+ s\, upbeat songs\, and lots of movement to spark curiosity and build early
+  literacy skills. A joyful time for toddlers and their caregivers to learn
+  and play together! Space is limited and available on a first-come\, first
+ -serve basis. Ages 18 months to 36 months & caregivers.\\n\\nMore info: ht
+ tps://irvinepubliclibrary.libcal.com/event/17979024
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17979024
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Toddler Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Toddler Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Toddler Storytime
+DTSTART;TZID=America/Los_Angeles:20270111T103000
+DTEND;TZID=America/Los_Angeles:20270111T110000
+DTSTAMP:20261222T153829Z
 UID:6d0173b784e73709f5ce0dcec9993311@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2843,7 +2873,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Craft Corner
 DTSTART;TZID=America/Los_Angeles:20270111T103000
 DTEND;TZID=America/Los_Angeles:20270111T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:9e99fcebae86a7dd2b64fd9ea757530a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
@@ -2869,7 +2899,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Korean Book Club
 DTSTART;TZID=America/Los_Angeles:20270111T110000
 DTEND;TZID=America/Los_Angeles:20270111T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c085b0536502a3ccd233e4b55a60e6fc@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Book Clubs
@@ -2898,7 +2928,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Bella Terra Kids Club: Snow Much Fun!
 DTSTART;TZID=America/Los_Angeles:20270111T110000
 DTEND;TZID=America/Los_Angeles:20270111T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c59f9c8ca1f5903af52e05abdefe82a6@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids,baby,toddler
@@ -2925,7 +2955,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Bilingual Spanish Storytime
 DTSTART;TZID=America/Los_Angeles:20270111T111500
 DTEND;TZID=America/Los_Angeles:20270111T114500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a72196b54fceeea539755381ce1ec07d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Bilingual,Program,Storyti
@@ -2953,7 +2983,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Preschool Storytime
 DTSTART;TZID=America/Los_Angeles:20270111T113000
 DTEND;TZID=America/Los_Angeles:20270111T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:9774652e64a54aa1fa7f4366ffbf5024@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -2982,7 +3012,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Fun with Colors
 DTSTART;TZID=America/Los_Angeles:20270111T114500
 DTEND;TZID=America/Los_Angeles:20270111T121500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:8ce8c658f06e092bb3cfcb87258b82f8@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -3008,7 +3038,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Chess Afternoons
 DTSTART;TZID=America/Los_Angeles:20270111T160000
 DTEND;TZID=America/Los_Angeles:20270111T164500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:1f09a5fe3364273b04d8de05ca2709da@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games
@@ -3034,7 +3064,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Crafternoon: Friendship Bracelets
 DTSTART;TZID=America/Los_Angeles:20270111T160000
 DTEND;TZID=America/Los_Angeles:20270111T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:f3c106048954d626fa017412543eac2d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program
@@ -3060,21 +3090,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Toddler Time
 DTSTART;TZID=America/Los_Angeles:20270112T090000
-DTEND;TZID=America/Los_Angeles:20270112T090000
-DTSTAMP:20261221T174047Z
+DTEND;TZID=America/Los_Angeles:20270112T100000
+DTSTAMP:20261222T153829Z
 UID:49dbd29736919ce9613ab64b5afb1a20@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
 DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
- 0 months\\nCategory: Music & Dance\\n\\nWe’re opening the city just for
-  toddlers! \nClimb\, dance\, problem-solve\, and pretend your way through
-  our miniature world\, designed to support movement\, connection\, and big
-  developmental leaps. \nDesigned for children 19 months to 3 years. \n
- This program is exclusively for toddlers and their caregivers. No older s
- iblings\, please. \n*Registration ahead is required for non-members*\nEve
- ry Tuesday!\n9:00 AM – 10:00 AM\nFee: $15 per person  \nGENERAL PUBLIC 
- REGISTER HERE\\n\\nMore info: https://www.pretendcity.org/events/toddler-t
- ime/
+ 0 months\\nCategory: Music & Dance\\n\\nToddler Town is now Toddler Time! 
+ Beginning January 12\, join us every Tuesday for a special hour of toddler
+  exploration\, followed by a full day of play. Climb\, dance\, problem-sol
+ ve\, and pretend your way through our miniature world\, designed to suppor
+ t movement\, connection\, and big developmental leaps. \nAges: 18 months 
+ through 3 years\nWhen: Every Tuesday\nTime: 9:00–10:00 am\nAdmission: $1
+ 5 per person\nOnline registration:  Required for general admission guests
+ \n*Members do not need to register.\nThis special hour is exclusively for 
+ toddlers and their grown-ups. No older siblings\, please.\\n\\nMore info: 
+ https://www.pretendcity.org/events/toddler-time/
 LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
  \, 92618
 URL:https://www.pretendcity.org/events/toddler-time/
@@ -3090,30 +3121,31 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Preschool Storytime
-DTSTART;TZID=America/Los_Angeles:20270112T103000
-DTEND;TZID=America/Los_Angeles:20270112T110000
-DTSTAMP:20261221T174047Z
-UID:550b778defc3a396d3940d02474a3755@family-events-agent
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270112T090000
+DTEND;TZID=America/Los_Angeles:20270112T100000
+DTSTAMP:20261222T153829Z
+UID:266d128ef267fbfd541a38b313f5fd8b@family-events-agent
 SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Storytime
-DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
- e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet your little one ready
-  for Kindergarten! Enjoy delightful stories\, lively songs\, and playful m
- ovements that build early literacy\, language\, and social skills while sp
- arking a love of books and learning along the way. Space is limited and av
- ailable on a first-come\, first-serve basis. Ages 3-5 & caregivers.\\n\\nM
- ore info: https://irvinepubliclibrary.libcal.com/event/17979357
-LOCATION:University Park Library Community Room \, University Park Library
-URL:https://irvinepubliclibrary.libcal.com/event/17979357
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on Tuesdays.\nMore days\, more play! Join us every Tuesday from 10 a.m. 
+ to 4 p.m. for more fun\, learning and discovery.\nWe look forward to seein
+ g you at 10 a.m.!\\n\\nMore info: https://www.pretendcity.org/events/no-ea
+ rly-entry-for-members-2/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-2/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Preschool Storytime
+DESCRIPTION:Tomorrow: No Early Entry for Members
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Preschool Storytime
+DESCRIPTION:In 2 hours: No Early Entry for Members
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -3121,7 +3153,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Bilingual English/Chinese Storytime
 DTSTART;TZID=America/Los_Angeles:20270112T103000
 DTEND;TZID=America/Los_Angeles:20270112T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:87eaf1ac42372ebd401127757db932b9@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
@@ -3147,7 +3179,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Play and Learn
 DTSTART;TZID=America/Los_Angeles:20270112T103000
 DTEND;TZID=America/Los_Angeles:20270112T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4f592cc7ae08315f49d8313de18fc838@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -3171,10 +3203,38 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Preschool Storytime
+DTSTART;TZID=America/Los_Angeles:20270112T103000
+DTEND;TZID=America/Los_Angeles:20270112T110000
+DTSTAMP:20261222T153829Z
+UID:550b778defc3a396d3940d02474a3755@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet your little one ready
+  for Kindergarten! Enjoy delightful stories\, lively songs\, and playful m
+ ovements that build early literacy\, language\, and social skills while sp
+ arking a love of books and learning along the way. Space is limited and av
+ ailable on a first-come\, first-serve basis. Ages 3-5 & caregivers.\\n\\nM
+ ore info: https://irvinepubliclibrary.libcal.com/event/17979357
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17979357
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Preschool Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Preschool Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270112T103000
 DTEND;TZID=America/Los_Angeles:20270112T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:6ebfd61d739fff4025647c721dc93c47@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3202,7 +3262,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Craft Corner
 DTSTART;TZID=America/Los_Angeles:20270112T103000
 DTEND;TZID=America/Los_Angeles:20270112T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5947ad094a8b5b3698628a690892133a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
@@ -3228,7 +3288,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Magic frost painting
 DTSTART;TZID=America/Los_Angeles:20270112T150000
 DTEND;TZID=America/Los_Angeles:20270112T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:8eb79f2d87cdd0609af499bff92c63cf@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY
@@ -3254,7 +3314,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270112T153000
 DTEND;TZID=America/Los_Angeles:20270112T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:eaeb79939780961b19d062937533051b@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -3280,7 +3340,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270112T160000
 DTEND;TZID=America/Los_Angeles:20270112T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:79d5518d2f7a83370985627412e68e89@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -3306,7 +3366,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Kids' Kitchen
 DTSTART;TZID=America/Los_Angeles:20270112T160000
 DTEND;TZID=America/Los_Angeles:20270112T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:861c5de959754a618d921d1be6687f68@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Food Literacy,Program
@@ -3333,7 +3393,7 @@ BEGIN:VEVENT
 SUMMARY:Wiggly Wednesdays
 DTSTART;TZID=America/Los_Angeles:20270113T110000
 DTEND;TZID=America/Los_Angeles:20270113T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:de8dc93fdd984fe0ce43657a75425c85@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -3359,10 +3419,63 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Bilingual Storytime (English/Spanish)
+DTSTART;TZID=America/Los_Angeles:20270113T103000
+DTEND;TZID=America/Los_Angeles:20270113T110000
+DTSTAMP:20261222T153829Z
+UID:95d97a86c55e51ebf1b79484b01f1df5@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nJoin us every Wednesday at 10:30 am for a fu
+ n mix of Spanish and English stories and songs. Acompáñenos cada miérco
+ les a las 10:30 am para una divertida mezcla de cuentos y canciones en esp
+ añol y inglés.\\n\\nMore info: https://ocpl.libcal.com/event/18252006
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18252006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bilingual Storytime (English/Spanish)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Bilingual Storytime (English/Spanish)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Family Storytime and Craft
+DTSTART;TZID=America/Los_Angeles:20270113T103000
+DTEND;TZID=America/Los_Angeles:20270113T113000
+DTSTAMP:20261222T153829Z
+UID:18ff68a8909119c5a0a5f683c32d887a@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Stor
+ ytime
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: Storytime\\n\\nJoin us for an early literacy program for f
+ amilies with children ages 0-8 years old. We will read books\, sing songs
+ \, and do a fun\, simple craft. No registration required. While supplies l
+ ast.\\n\\nMore info: https://ocpl.libcal.com/event/17901654
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17901654
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Family Storytime and Craft
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Family Storytime and Craft
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270113T103000
 DTEND;TZID=America/Los_Angeles:20270113T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:3751d3e36fc75e95e625d0b45b7848c1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3387,36 +3500,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Bilingual Storytime (English/Spanish)
-DTSTART;TZID=America/Los_Angeles:20270113T103000
-DTEND;TZID=America/Los_Angeles:20270113T110000
-DTSTAMP:20261221T174047Z
-UID:95d97a86c55e51ebf1b79484b01f1df5@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
-DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
- hs\\nCategory: Storytime\\n\\nJoin us every Wednesday at 10:30 am for a fu
- n mix of Spanish and English stories and songs. Acompáñenos cada miérco
- les a las 10:30 am para una divertida mezcla de cuentos y canciones en esp
- añol y inglés.\\n\\nMore info: https://ocpl.libcal.com/event/18252006
-LOCATION:Tustin\, Tustin
-URL:https://ocpl.libcal.com/event/18252006
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bilingual Storytime (English/Spanish)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Bilingual Storytime (English/Spanish)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270113T103000
 DTEND;TZID=America/Los_Angeles:20270113T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e9588f1811c1d5dcd91272d05e9ab863@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3441,37 +3528,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Storytime and Craft
-DTSTART;TZID=America/Los_Angeles:20270113T103000
-DTEND;TZID=America/Los_Angeles:20270113T113000
-DTSTAMP:20261221T174047Z
-UID:18ff68a8909119c5a0a5f683c32d887a@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Stor
- ytime
-DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
- ths\\nCategory: Storytime\\n\\nJoin us for an early literacy program for f
- amilies with children ages 0-8 years old. We will read books\, sing songs
- \, and do a fun\, simple craft. No registration required. While supplies l
- ast.\\n\\nMore info: https://ocpl.libcal.com/event/17901654
-LOCATION:El Toro\, El Toro
-URL:https://ocpl.libcal.com/event/17901654
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Storytime and Craft
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Storytime and Craft
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Preschool Storytime
 DTSTART;TZID=America/Los_Angeles:20270113T103000
 DTEND;TZID=America/Los_Angeles:20270113T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:821107d13ea667cf420d23884be148b2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3499,7 +3559,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Music & Movement Storytime
 DTSTART;TZID=America/Los_Angeles:20270113T110000
 DTEND;TZID=America/Los_Angeles:20270113T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:bbe4910ced3b18ec906412bc8ca0f233@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3525,7 +3585,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270113T113000
 DTEND;TZID=America/Los_Angeles:20270113T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:37953a11b64c651c87207b33fcffc45c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -3551,7 +3611,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] LEGO Build Day
 DTSTART;TZID=America/Los_Angeles:20270113T153000
 DTEND;TZID=America/Los_Angeles:20270113T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:23257c8c188a8c7fe5249029e555dd0f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -3576,7 +3636,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Loteria
 DTSTART;TZID=America/Los_Angeles:20270113T160000
 DTEND;TZID=America/Los_Angeles:20270113T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:30699a9c96d99b37d151a0f496e7ec75@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games / Gaming
@@ -3603,7 +3663,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Neurodivergent Family Night
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T190000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:6410e367a61ff81a1ca2d8df9f038eff@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -3642,7 +3702,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Sensory Play and Learn
 DTSTART;TZID=America/Los_Angeles:20270114T103000
 DTEND;TZID=America/Los_Angeles:20270114T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:cd260b8caf268a2ddb53082cf4ebc450@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Sensory Friendly
@@ -3669,7 +3729,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Toddler Storytime
 DTSTART;TZID=America/Los_Angeles:20270114T103000
 DTEND;TZID=America/Los_Angeles:20270114T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a220ada421edc110a700afe79837f833@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3698,7 +3758,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Dance Party!
 DTSTART;TZID=America/Los_Angeles:20270114T103000
 DTEND;TZID=America/Los_Angeles:20270114T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:f32ae7f6f7ae087f51019b4a6124ad37@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Dance,Music
@@ -3722,10 +3782,35 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Music & Movement Storytime
+DTSTART;TZID=America/Los_Angeles:20270114T110000
+DTEND;TZID=America/Los_Angeles:20270114T113000
+DTSTAMP:20261222T153829Z
+UID:4baa7099bbd9a2e7e0b6e139be11e1df@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nVisit us each Thursday at 11am for a fun int
+ eractive storytime celebrating music and dance.\\n\\nMore info: https://oc
+ pl.libcal.com/event/18252133
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18252133
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Music & Movement Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Music & Movement Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Japanese Storytime
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:82f66875a7e57ebea82360f82c3917f2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3748,35 +3833,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Music & Movement Storytime
-DTSTART;TZID=America/Los_Angeles:20270114T110000
-DTEND;TZID=America/Los_Angeles:20270114T113000
-DTSTAMP:20261221T174047Z
-UID:4baa7099bbd9a2e7e0b6e139be11e1df@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
-DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
- hs\\nCategory: Storytime\\n\\nVisit us each Thursday at 11am for a fun int
- eractive storytime celebrating music and dance.\\n\\nMore info: https://oc
- pl.libcal.com/event/18252133
-LOCATION:Tustin\, Tustin
-URL:https://ocpl.libcal.com/event/18252133
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Music & Movement Storytime
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Music & Movement Storytime
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Kindergarten Readiness Storytime
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4168523be86470e70e39a0cb42b0f14d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -3802,7 +3862,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stay & Play
 DTSTART;TZID=America/Los_Angeles:20270114T113000
 DTEND;TZID=America/Los_Angeles:20270114T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:6117ef7a39b12cf576bd024f264fd875@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program
@@ -3825,37 +3885,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Tween Book Club
-DTSTART;TZID=America/Los_Angeles:20270114T160000
-DTEND;TZID=America/Los_Angeles:20270114T164500
-DTSTAMP:20261221T174047Z
-UID:4c17c5b214f7a87699430d54a0c2e8f5@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Book Clubs
-DESCRIPTION:Organizer: Irvine Public Library - Katie Wheeler\\nCost: free
- \\nAges: 0-60 months\\nCategory: Community\\n\\nTweens in grades 4-8\, com
- e join us each month as we explore a different genre. Talk about the book 
- you read\, hear what your friends are reading\, and find new titles you’
- ll love.\\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/1798
- 4151
-LOCATION:Katie Wheeler Library Children's Area \, Katie Wheeler Library
-URL:https://irvinepubliclibrary.libcal.com/event/17984151
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Tween Book Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Tween Book Club
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] ESL Conversation Group
 DTSTART;TZID=America/Los_Angeles:20270114T160000
 DTEND;TZID=America/Los_Angeles:20270114T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:64f682acb0bb34585e465b1c41e7e503@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,English Language Learning
@@ -3879,10 +3912,37 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Tween Book Club
+DTSTART;TZID=America/Los_Angeles:20270114T160000
+DTEND;TZID=America/Los_Angeles:20270114T164500
+DTSTAMP:20261222T153829Z
+UID:4c17c5b214f7a87699430d54a0c2e8f5@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Book Clubs
+DESCRIPTION:Organizer: Irvine Public Library - Katie Wheeler\\nCost: free
+ \\nAges: 0-60 months\\nCategory: Community\\n\\nTweens in grades 4-8\, com
+ e join us each month as we explore a different genre. Talk about the book 
+ you read\, hear what your friends are reading\, and find new titles you’
+ ll love.\\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/1798
+ 4151
+LOCATION:Katie Wheeler Library Children's Area \, Katie Wheeler Library
+URL:https://irvinepubliclibrary.libcal.com/event/17984151
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tween Book Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Tween Book Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Way to Play Day
 DTSTART;TZID=America/Los_Angeles:20270115T100000
 DTEND;TZID=America/Los_Angeles:20270115T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b0cddba3400ebe923b2bcaa51399ef72@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -3921,7 +3981,7 @@ BEGIN:VEVENT
 SUMMARY:Friendship Friday
 DTSTART;TZID=America/Los_Angeles:20270115T110000
 DTEND;TZID=America/Los_Angeles:20270115T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:ff0f6a6ef97eeb551babd9adc1fd9ec8@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -3953,7 +4013,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Create-It-Yourself: Vision Boards and Punch Cards
 DTSTART;TZID=America/Los_Angeles:20270115T140000
 DTEND;TZID=America/Los_Angeles:20270115T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:088f13dacbd43a8ad6c7b21ddca2e1da@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Crafts
@@ -3980,7 +4040,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Lego Block Party
 DTSTART;TZID=America/Los_Angeles:20270115T153000
 DTEND;TZID=America/Los_Angeles:20270115T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b7d25eb490062f75492b35635e066c38@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
@@ -4007,7 +4067,7 @@ BEGIN:VEVENT
 SUMMARY:Dogs on Duty
 DTSTART;TZID=America/Los_Angeles:20270116T110000
 DTEND;TZID=America/Los_Angeles:20270116T133000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:a15950406b703523c87a2520ab7adf5e@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -4041,7 +4101,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20270116T090000
 DTEND;TZID=America/Los_Angeles:20270116T093000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:13ea1945928fc1101795295047b454ad@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -4063,10 +4123,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Lego Challenge
+DTSTART;TZID=America/Los_Angeles:20270116T103000
+DTEND;TZID=America/Los_Angeles:20270116T113000
+DTSTAMP:20261222T153829Z
+UID:135a36eb8cbd847f9ace32fe318df132@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: STEM\\n\\nBring your family and friends to the library and
+  complete the weekly Lego Challenge! How many challenge cards can you comp
+ lete?\n\nNo registration required. All materials provided. While supplies 
+ last.\\n\\nMore info: https://ocpl.libcal.com/event/17901689
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17901689
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Lego Challenge
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Lego Challenge
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Super Saturday
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T111500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:2c98e1c5b4b73dfff5ce984f8b152f88@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,STEAM
@@ -4090,36 +4176,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Lego Challenge
-DTSTART;TZID=America/Los_Angeles:20270116T103000
-DTEND;TZID=America/Los_Angeles:20270116T113000
-DTSTAMP:20261221T174047Z
-UID:135a36eb8cbd847f9ace32fe318df132@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Program,STEAM
-DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
- ths\\nCategory: STEM\\n\\nBring your family and friends to the library and
-  complete the weekly Lego Challenge! How many challenge cards can you comp
- lete?\n\nNo registration required. All materials provided. While supplies 
- last.\\n\\nMore info: https://ocpl.libcal.com/event/17901689
-LOCATION:El Toro\, El Toro
-URL:https://ocpl.libcal.com/event/17901689
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Lego Challenge
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Lego Challenge
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Family Storytime
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T111500
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:7565176291366247437275f937349edf@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Family,Storytime
@@ -4147,7 +4207,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Lunar New Year Storytime & Lion Dance Performance
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:37e5b958ffabb0e8745157fcb7c5b344@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Culture,Cultural C
@@ -4175,7 +4235,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] A Year of Good Food - MGOC Workshop
 DTSTART;TZID=America/Los_Angeles:20270116T140000
 DTEND;TZID=America/Los_Angeles:20270116T153000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e751db0ea17094ab2a0d32bd4f804087@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Food Literac
@@ -4205,10 +4265,38 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270117T090000
+DTEND;TZID=America/Los_Angeles:20270117T100000
+DTSTAMP:20261222T153829Z
+UID:eaf5eabeb81d85cbc7a153f4741be4fe@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on Sundays.\nWe look forward to seeing you at 10 a.m.!\\n\\nMore info: h
+ ttps://www.pretendcity.org/events/no-early-entry-for-members-5/2027-01-17/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-5/2027-0
+ 1-17/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adventures in the City
 DTSTART;TZID=America/Los_Angeles:20270117T110000
 DTEND;TZID=America/Los_Angeles:20270117T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:683df68fd9daa3a3dbff5445daf253c0@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -4239,7 +4327,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Appreciate a Dragon Day
 DTSTART;TZID=America/Los_Angeles:20270117T110000
 DTEND;TZID=America/Los_Angeles:20270117T120000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:bf28f86414868ee9c517388817531092@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -4265,7 +4353,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Create-It-Yourself: Paint Tote Bags
 DTSTART;TZID=America/Los_Angeles:20270117T140000
 DTEND;TZID=America/Los_Angeles:20270117T150000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:6908686ac3a05007329088bf85d31d98@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Arts & Crafts
@@ -4293,7 +4381,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] ESL Cafe: Conversation Club
 DTSTART;TZID=America/Los_Angeles:20270117T150000
 DTEND;TZID=America/Los_Angeles:20270117T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:e7bff671c139e62fafdbd1fe176f291f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,English Language Learning
@@ -4321,7 +4409,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Library Closed
 DTSTART;TZID=America/Los_Angeles:20270118T000000
 DTEND;TZID=America/Los_Angeles:20270119T000000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:75777fc5500c5933cb00ca8144981354@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family
@@ -4341,10 +4429,37 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270118T090000
+DTEND;TZID=America/Los_Angeles:20270118T100000
+DTSTAMP:20261222T153829Z
+UID:e2d67f55a3d62c601bc445f16f9f1317@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on federal holidays.\nWe look forward to seeing you at 10 a.m.!\\n\\nMor
+ e info: https://www.pretendcity.org/events/no-early-entry-for-members-3/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MLK Day at Pretend City
 DTSTART;TZID=America/Los_Angeles:20270118T100000
 DTEND;TZID=America/Los_Angeles:20270118T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:2033152609fc427a215c977d816d1d02@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
@@ -4371,20 +4486,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Toddler Time
 DTSTART;TZID=America/Los_Angeles:20270119T090000
-DTEND;TZID=America/Los_Angeles:20270119T090000
-DTSTAMP:20261221T174047Z
+DTEND;TZID=America/Los_Angeles:20270119T100000
+DTSTAMP:20261222T153829Z
 UID:2fe1d3195653f73703dd2e8fab5eae06@family-events-agent
 SEQUENCE:0
 CATEGORIES:children,play,toddler,museum,family
 DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
- 0 months\\nCategory: Music & Dance\\n\\nWe’re opening the city just for
-  toddlers! \nClimb\, dance\, problem-solve\, and pretend your way through
-  our miniature world\, designed to support movement\, connection\, and big
-  developmental leaps. \nDesigned for children 19 months to 3 years. \n
- This program is exclusively for toddlers and their caregivers. No older s
- iblings\, please. \n*Registration ahead is required*\nEvery Tuesday!\n9:0
- 0 AM – 10:00 AM\nFee: $15 per person  \nGENERAL PUBLIC REGISTER HERE\\n
- \\nMore info: https://www.pretendcity.org/events/toddler-time/2027-01-19/
+ 0 months\\nCategory: Music & Dance\\n\\nToddler Town is now Toddler Time! 
+ Beginning January 12\, join us every Tuesday for a special hour of toddler
+  exploration\, followed by a full day of play. Climb\, dance\, problem-sol
+ ve\, and pretend your way through our miniature world\, designed to suppor
+ t movement\, connection\, and big developmental leaps. \nAges: 18 months 
+ through 3 years\nWhen: Every Tuesday\nTime: 9:00–10:00 am\nAdmission: $1
+ 5 per person\nOnline registration:  Required for general admission guests
+ \n*Members do not need to register.\nThis special hour is exclusively for 
+ toddlers and their grown-ups. No older siblings\, please.\\n\\nMore info: 
+ https://www.pretendcity.org/events/toddler-time/2027-01-19/
 LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
  \, 92618
 URL:https://www.pretendcity.org/events/toddler-time/2027-01-19/
@@ -4400,10 +4517,66 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Early Entry for Members
+DTSTART;TZID=America/Los_Angeles:20270119T090000
+DTEND;TZID=America/Los_Angeles:20270119T100000
+DTSTAMP:20261222T153829Z
+UID:220702bd8a203e648e26cc459fa82955@family-events-agent
+SEQUENCE:0
+CATEGORIES:children,play,toddler,museum,family
+DESCRIPTION:Organizer: Pretend City Children's Museum - Events\\nAges: 0-6
+ 0 months\\nCategory: Play & Games\\n\\nMember Reminder: Early entry for me
+ mbers is available Wednesday through Saturday only. There is no early entr
+ y on Tuesdays.\nMore days\, more play! Join us every Tuesday from 10 a.m. 
+ to 4 p.m. for more fun\, learning and discovery.\nWe look forward to seein
+ g you at 10 a.m.!\\n\\nMore info: https://www.pretendcity.org/events/no-ea
+ rly-entry-for-members-2/2027-01-19/
+LOCATION:Pretend City Children's Museum - Events\, 29 Hubble\, Irvine\, CA
+ \, 92618
+URL:https://www.pretendcity.org/events/no-early-entry-for-members-2/2027-0
+ 1-19/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: No Early Entry for Members
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: No Early Entry for Members
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Bilingual English/Chinese Storytime
+DTSTART;TZID=America/Los_Angeles:20270119T103000
+DTEND;TZID=America/Los_Angeles:20270119T110000
+DTSTAMP:20261222T153829Z
+UID:460872512c59e768361eea322713dc63@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nJoin us for a fun mix of songs and stories c
+ onducted in English and Chinese. \n\n中英雙語故事時間 透過故事
+ 、兒歌、和手指謠，一起陪伴孩子進入閱讀的世界.\\n\\nM
+ ore info: https://ocpl.libcal.com/event/18252003
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18252003
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bilingual English/Chinese Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Bilingual English/Chinese Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Preschool Storytime
 DTSTART;TZID=America/Los_Angeles:20270119T103000
 DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:9cfbebb58953995aa714284465e69cb3@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -4428,36 +4601,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Bilingual English/Chinese Storytime
-DTSTART;TZID=America/Los_Angeles:20270119T103000
-DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20261221T174047Z
-UID:460872512c59e768361eea322713dc63@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
-DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
- hs\\nCategory: Storytime\\n\\nJoin us for a fun mix of songs and stories c
- onducted in English and Chinese. \n\n中英雙語故事時間 透過故事
- 、兒歌、和手指謠，一起陪伴孩子進入閱讀的世界.\\n\\nM
- ore info: https://ocpl.libcal.com/event/18252003
-LOCATION:Tustin\, Tustin
-URL:https://ocpl.libcal.com/event/18252003
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Bilingual English/Chinese Storytime
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Bilingual English/Chinese Storytime
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Baby Storytime
 DTSTART;TZID=America/Los_Angeles:20270119T103000
 DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:79b76c89a85ad1061b0e4e11a6b8bcdb@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Storytime
@@ -4485,7 +4632,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Storytime & Craft Corner
 DTSTART;TZID=America/Los_Angeles:20270119T103000
 DTEND;TZID=America/Los_Angeles:20270119T113000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:b4153daf90ca1fc94a838db7db63cd17@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Storytime
@@ -4511,7 +4658,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270119T153000
 DTEND;TZID=America/Los_Angeles:20270119T160000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4efc4dde6dc24fc308b88c832107ad2d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -4537,7 +4684,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Homework Help
 DTSTART;TZID=America/Los_Angeles:20270119T160000
 DTEND;TZID=America/Los_Angeles:20270119T163000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:006a530fe7f9f0649945575ee730b80a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Homework Help
@@ -4563,7 +4710,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Tween Zone: Dungeons and Dragons
 DTSTART;TZID=America/Los_Angeles:20270119T160000
 DTEND;TZID=America/Los_Angeles:20270119T173000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:c3fb3d95e0ad38c2c2a8dea18f5d54ad@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games
@@ -4590,7 +4737,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Read to a Dog
 DTSTART;TZID=America/Los_Angeles:20270119T160000
 DTEND;TZID=America/Los_Angeles:20270119T170000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:5e9665788648231cef51e6136ff5c454@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Program,Read to a Dog
@@ -4617,7 +4764,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Lotería
 DTSTART;TZID=America/Los_Angeles:20270119T173000
 DTEND;TZID=America/Los_Angeles:20270119T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:1bd31ab7b14578bf777bbccffcd4f515@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Games / Gaming,Program
@@ -4644,7 +4791,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Crafty Adults - Wood Chime / Ornament
 DTSTART;TZID=America/Los_Angeles:20270119T173000
 DTEND;TZID=America/Los_Angeles:20270119T183000
-DTSTAMP:20261221T174047Z
+DTSTAMP:20261222T153829Z
 UID:4666d2405b33ee7069e9f5f17e58515e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Workshop
@@ -4665,6 +4812,306 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:In 2 hours: Crafty Adults - Wood Chime / Ornament
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Bilingual Storytime (English/Spanish)
+DTSTART;TZID=America/Los_Angeles:20270120T103000
+DTEND;TZID=America/Los_Angeles:20270120T110000
+DTSTAMP:20261222T153829Z
+UID:10e4ad1bc3475c37300a10e1893096ce@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Early Learning,Storytime
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nJoin us every Wednesday at 10:30 am for a fu
+ n mix of Spanish and English stories and songs. Acompáñenos cada miérco
+ les a las 10:30 am para una divertida mezcla de cuentos y canciones en esp
+ añol y inglés.\\n\\nMore info: https://ocpl.libcal.com/event/18252007
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18252007
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bilingual Storytime (English/Spanish)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Bilingual Storytime (English/Spanish)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Family Storytime and Craft
+DTSTART;TZID=America/Los_Angeles:20270120T103000
+DTEND;TZID=America/Los_Angeles:20270120T113000
+DTSTAMP:20261222T153829Z
+UID:83c6eaad11c93545cc0b7bec14fb90f6@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Crafts & DIY,Program,Stor
+ ytime
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: Storytime\\n\\nJoin us for an early literacy program for f
+ amilies with children ages 0-8 years old. We will read books\, sing songs
+ \, and do a fun\, simple craft. No registration required. While supplies l
+ ast.\\n\\nMore info: https://ocpl.libcal.com/event/17901655
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17901655
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Family Storytime and Craft
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Family Storytime and Craft
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Baby Storytime
+DTSTART;TZID=America/Los_Angeles:20270120T103000
+DTEND;TZID=America/Los_Angeles:20270120T110000
+DTSTAMP:20261222T153829Z
+UID:bb2c938ac4bd5c9d451947e5a6a56164@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nCuddle up and connect wit
+ h your little one during this cozy storytime designed just for babies! Enj
+ oy gentle stories\, sweet songs\, and soothing rhymes that help support ea
+ rly development and social skills. Space is limited and available on a fir
+ st-come\, first-serve basis. Ages 0-18 months & caregivers.\\n\\nMore info
+ : https://irvinepubliclibrary.libcal.com/event/17930539
+LOCATION:University Park Library Community Room \, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17930539
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Baby Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Baby Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Baby Storytime
+DTSTART;TZID=America/Los_Angeles:20270120T103000
+DTEND;TZID=America/Los_Angeles:20270120T110000
+DTSTAMP:20261222T153829Z
+UID:f05b1b476a4967e1f3c569e9c223613d@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - Katie Wheeler\\nCost: free
+ \\nAges: 0-60 months\\nCategory: Storytime\\n\\nCuddle up and connect with
+  your little one during this cozy storytime designed just for babies! Enjo
+ y gentle stories\, sweet songs\, and soothing rhymes that help support ear
+ ly development and social skills. \n\nSpace is limited and available on a 
+ first-come\, first-serve basis. Age 0 months to 18 months and caregivers.
+ \\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/17938910
+LOCATION:Katie Wheeler Library Children's Area \, Katie Wheeler Library
+URL:https://irvinepubliclibrary.libcal.com/event/17938910
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Baby Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Baby Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Preschool Storytime
+DTSTART;TZID=America/Los_Angeles:20270120T103000
+DTEND;TZID=America/Los_Angeles:20270120T110000
+DTSTAMP:20261222T153829Z
+UID:1e651fdf2128a42142656d3070d2bf79@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - Heritage Park\\nCost: free
+ \\nAges: 0-60 months\\nCategory: Storytime\\n\\nGet your little one ready 
+ for Kindergarten! Enjoy delightful stories\, lively songs\, and playful mo
+ vements that build early literacy\, language\, and social skills while spa
+ rking a love of books and learning along the way. Space is limited and ava
+ ilable on a first-come\, first-serve basis. Ages 3-5 & caregivers.\\n\\nMo
+ re info: https://irvinepubliclibrary.libcal.com/event/17979469
+LOCATION:Heritage Park Library Community Room \, Heritage Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17979469
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Preschool Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Preschool Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Music & Movement Storytime
+DTSTART;TZID=America/Los_Angeles:20270120T110000
+DTEND;TZID=America/Los_Angeles:20270120T113000
+DTSTAMP:20261222T153829Z
+UID:4930014b7606967cc90ac31faab37a00@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: OCPL - Aliso Viejo Branch\\nCost: free\\nAges: 0-60
+  months\\nCategory: Storytime\\n\\nJoin us for a fun interactive storytime
+  celebrating stories\, music\, and dance.\n\nPlay & Learn follows storytim
+ e.\n\nIdeal for children ages 5 and under and their caregivers.\n\nNo regi
+ stration required.\\n\\nMore info: https://ocpl.libcal.com/event/17918712
+LOCATION:Aliso Viejo\, Aliso Viejo
+URL:https://ocpl.libcal.com/event/17918712
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Music & Movement Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Music & Movement Storytime
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Stay & Play
+DTSTART;TZID=America/Los_Angeles:20270120T113000
+DTEND;TZID=America/Los_Angeles:20270120T120000
+DTSTAMP:20261222T153829Z
+UID:068aa499c97af875759f8aa93ee73669@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Program
+DESCRIPTION:Organizer: OCPL - Aliso Viejo Branch\\nCost: free\\nAges: 0-60
+  months\\nCategory: Storytime\\n\\nJoin us after storytime for open play! 
+ Play and social interaction are a great way for our littlest patrons to le
+ arn essential concepts.\n\nWe provide all the toys. No registration requir
+ ed!\\n\\nMore info: https://ocpl.libcal.com/event/17918741
+LOCATION:Aliso Viejo\, Aliso Viejo
+URL:https://ocpl.libcal.com/event/17918741
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Stay & Play
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Stay & Play
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Bilingual Family Book Group/ Grupo de lectura bilingüe par
+ a familias
+DTSTART;TZID=America/Los_Angeles:20270120T153000
+DTEND;TZID=America/Los_Angeles:20270120T163000
+DTSTAMP:20261222T153829Z
+UID:28b1923f1047d921e85125c2b6963b54@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Bilingual,Book Discussion
+ s,English,English Language Learning (ESL),Spanish
+DESCRIPTION:Organizer: OCPL - El Toro Branch\\nCost: free\\nAges: 0-60 mon
+ ths\\nCategory: Storytime\\n\\nPractice your language skills in English or
+  Spanish! Fluency in either language is NOT a requirement. All ages are we
+ lcome.\n\nPractique la lectura en inglés o español. No se requiere fluid
+ ez en ninguno de los idiomas. Apropiado para todas edades.\\n\\nMore info:
+  https://ocpl.libcal.com/event/17436905
+LOCATION:El Toro\, El Toro
+URL:https://ocpl.libcal.com/event/17436905
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Bilingual Family Book Group/ Grupo de lectura biling
+ üe para 
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Bilingual Family Book Group/ Grupo de lectura bili
+ ngüe para 
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Read to a Dog!
+DTSTART;TZID=America/Los_Angeles:20270120T153000
+DTEND;TZID=America/Los_Angeles:20270120T163000
+DTSTAMP:20261222T153829Z
+UID:8f560261545a63e5d2c40d3b2e8c0e39@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Program,Read to a Dog
+DESCRIPTION:Organizer: OCPL - Rancho Santa Margarita Branch\\nCost: free\
+ \nAges: 0-60 months\\nCategory: Storytime\\n\\nPractice reading with a ver
+ y special furry friend! Young readers can join specially trained therapy d
+ ogs to improve their reading confidence and skills in a fun and non-judgme
+ ntal environment.\\n\\nMore info: https://ocpl.libcal.com/event/18115882
+LOCATION:Rancho Santa Margarita
+URL:https://ocpl.libcal.com/event/18115882
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Read to a Dog!
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Read to a Dog!
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Hot Tea Social
+DTSTART;TZID=America/Los_Angeles:20270120T173000
+DTEND;TZID=America/Los_Angeles:20270120T183000
+DTSTAMP:20261222T153829Z
+UID:1ee2157ca9da17ee602f32f0f9efc796@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Food Literacy,Program
+DESCRIPTION:Organizer: OCPL - Tustin Branch\\nCost: free\\nAges: 0-60 mont
+ hs\\nCategory: Storytime\\n\\nWarm up with a cozy cup of tea and enjoy a r
+ elaxing afternoon of conversation and connection! Sample a variety of hot 
+ teas\, discover new favorites\, and enjoy good company.\\n\\nMore info: ht
+ tps://ocpl.libcal.com/event/18304934
+LOCATION:Tustin\, Tustin
+URL:https://ocpl.libcal.com/event/18304934
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Hot Tea Social
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Hot Tea Social
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] Sensory Storytime
+DTSTART;TZID=America/Los_Angeles:20270120T173000
+DTEND;TZID=America/Los_Angeles:20270120T181500
+DTSTAMP:20261222T153829Z
+UID:0be0a1fcbee0d27158760d2640d88464@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,family,Storytime
+DESCRIPTION:Organizer: Irvine Public Library - University Park\\nCost: fre
+ e\\nAges: 0-60 months\\nCategory: Storytime\\n\\nJoin us for a sensory sto
+ rytime\, an inclusive and interactive program designed for children of all
+  abilities. Program is designed to feature a calm environment with reduced
+  sensory input. Ages 3-12 with caregiver\, siblings welcome. Registration 
+ required.\\n\\nMore info: https://irvinepubliclibrary.libcal.com/event/179
+ 84206
+LOCATION:University Park Library\, University Park Library
+URL:https://irvinepubliclibrary.libcal.com/event/17984206
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Sensory Storytime
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Sensory Storytime
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
