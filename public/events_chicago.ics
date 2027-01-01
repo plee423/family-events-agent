@@ -23,215 +23,10 @@ TZOFFSETTO:-0500
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:[FREE] Noon Year's Eve Party
-DTSTART;TZID=America/Chicago:20261231T110000
-DTEND;TZID=America/Chicago:20261231T120000
-DTSTAMP:20261231T160136Z
-UID:ab3588c6df4a70c867150c9b6233f82d@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
- onths\\nCategory: Storytime\\n\\nRing in the New Year a little early! Come
-  dressed in your best and get ready to play some games and have some fun a
- s we countdown to NOON and celebrate 2027. For kids 3 and up. Accessibilit
- y Need sign language interpretation or other accessibility assistance for 
- this event? Please call (312) 747-8184 or email access@chipublib.org to re
- quest accommodations. Requests must be made at least 14 business days befo
- re the event.\\n\\nMore info: https://chipublib.bibliocommons.com/events/6
- ae8d2c4ebad22004549b755
-LOCATION:South Shore\, 2505 E. 73rd St.\, Chicago\, IL 60649
-URL:https://chipublib.bibliocommons.com/events/6ae8d2c4ebad22004549b755
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Noon Year's Eve Party
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Noon Year's Eve Party
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Basic Computer Skills Help
-DTSTART;TZID=America/Chicago:20261231T120000
-DTEND;TZID=America/Chicago:20261231T170000
-DTSTAMP:20261231T160136Z
-UID:c4d112962df56dd8639c246e74c51909@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nInterested in learning more about how to u
- se the computer or need a refresher? We are now offering one-on-one basic 
- computer skills development through the online resource Chicago Digital Le
- arn. If you prefer to use your own laptop\, feel free to bring it. Book a 
- 1-on-1 appointment\, or just drop by the desk on the 2nd floor with any te
- ch-related questions. For computer assistance\, please call or stop by the
-  branch. Accessibility Need sign language interpretation or other accessib
- ility assistance \\n\\nMore info: https://chipublib.bibliocommons.com/even
- ts/6971383a2c65973d00192502
-LOCATION:Chicago Bee\, 3647 S. State St.\, Chicago\, IL 60609
-URL:https://chipublib.bibliocommons.com/events/6971383a2c65973d00192502
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Basic Computer Skills Help
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Basic Computer Skills Help
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winter Celebration Dance Party!
-DTSTART;TZID=America/Chicago:20261231T111500
-DTEND;TZID=America/Chicago:20261231T120000
-DTSTAMP:20261231T160136Z
-UID:73993c27a7f268f0b8e0b5372f5be69e@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Great-Hall
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Music & Dance\\n\\nTwirl and twist to some favorite famil
- y tunes while wearing a sparkly winter accessory!\\n\\nMore info: https://
- www.chicagochildrensmuseum.org/program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Winter Celebration Dance Party!
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Winter Celebration Dance Party!
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Going Places: Paths\, Routes & Journeys
-DTSTART;TZID=America/Chicago:20270101T000000
-DTEND;TZID=America/Chicago:20270102T000000
-DTSTAMP:20261231T160136Z
-UID:6936c9b1691a7fa61aaec7ba9086565d@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Play & Games\\n\\nPack your imagination and get ready for
-  adventure! Going Places invites children and caregivers to explore moveme
- nt\, direction\, and journeys through playful experiences that encourage c
- uriosity\, creativity\, and discovery. Whether traveling across a room or 
- to an imaginary destination\, every adventure builds confidence\, sparks s
- torytelling\, and inspires new ways to play together.\\n\\nMore info: http
- s://www.chicagochildrensmuseum.org/program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Going Places: Paths\, Routes & Journeys
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Going Places: Paths\, Routes & Journeys
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Dough (Hourly Programming)
-DTSTART;TZID=America/Chicago:20270101T000000
-DTEND;TZID=America/Chicago:20270102T000000
-DTSTAMP:20261231T160136Z
-UID:e1e8e77035d295920635c53b16c761de@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Art-Studio
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Arts & Crafts\\n\\nJoin us for our annual dough sculpture
-  workshop. Shape anything from pretend cookies to latkes\, from cats to di
- nosaurs out of our handmade\, scented play dough. Let your sculptures dry 
- at home and keep your memories forever! Workshop Times 12:30\, 1:30\, 2:30
- \, 3:30 Space is limited in Art Studio and Tinkering Lab. Free passes are 
- available 1 hour before the workshop starts at each workshop location.\\n
- \\nMore info: https://www.chicagochildrensmuseum.org/program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Holiday Dough (Hourly Programming)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Holiday Dough (Hourly Programming)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Toy Playground (Hourly Programming)
-DTSTART;TZID=America/Chicago:20270101T000000
-DTEND;TZID=America/Chicago:20270102T000000
-DTSTAMP:20261231T160136Z
-UID:a22d35101f3083b432cf3f6701697253@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Play & Games\\n\\nHow can YOU help toy friends play toget
- her? You can think like an engineer and build a playground that toy friend
- s of all shapes and sizes can play on together! Ages 4 and up. Workshop Ti
- mes 12:30\, 1:30\, 2:30\, 3:30 Space is limited in Art Studio and Tinkerin
- g Lab. Free passes are available 1 hour before the workshop starts at each
-  workshop location.\\n\\nMore info: https://www.chicagochildrensmuseum.org
- /program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Toy Playground (Hourly Programming)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Toy Playground (Hourly Programming)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Mini Mavericks - Child Enrichment Playdate (FREE)
-DTSTART;TZID=America/Chicago:20270101T084500
-DTEND;TZID=America/Chicago:20270101T101500
-DTSTAMP:20261231T160136Z
-UID:0738e868e27ccb0d75bab11354ef31a6@family-events-agent
-SEQUENCE:0
-CATEGORIES:family,community,kids
-DESCRIPTION:Organizer: Eventbrite - Chicago Family Events\\nCost: free\\nA
- ges: 0-60 months\\nCategory: Storytime\\n\\nWe invite you to bring your ch
- ildren to make new friends and develop social skills with interactive toys
- \, simple crafts\, and storytime.\\n\\nMore info: https://www.eventbrite.c
- om/e/mini-mavericks-child-enrichment-playdate-free-tickets-1999509732435
-LOCATION:2101 N Fremont St\, 2101 North Fremont Street\, Chicago\, IL\, 60
- 614
-URL:https://www.eventbrite.com/e/mini-mavericks-child-enrichment-playdate-
- free-tickets-1999509732435
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Mini Mavericks - Child Enrichment Playdate (FREE)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Mini Mavericks - Child Enrichment Playdate (FREE)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winter Celebration Dance Party!
 DTSTART;TZID=America/Chicago:20270101T131500
 DTEND;TZID=America/Chicago:20270101T141500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9d4bef7b0122a91b2af3081cb31b2f3a@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Great-Hall
@@ -254,10 +49,34 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] New Year’s ReZoolutions
+DTSTART;TZID=America/Chicago:20270102T000000
+DTEND;TZID=America/Chicago:20270102T010000
+DTSTAMP:20270101T162525Z
+UID:2b606d0dbc25cd09e6057299e37acba0@family-events-agent
+SEQUENCE:0
+CATEGORIES:zoo,animals,family,free,outdoor
+DESCRIPTION:Organizer: Lincoln Park Zoo - Events\\nCost: always free\\nCat
+ egory: General\\n\\nAll Ages\\n\\nMore info: https://www.lpzoo.org/event/n
+ ew-years-rezoolutions/
+LOCATION:Lincoln Park Zoo - Events
+URL:https://www.lpzoo.org/event/new-years-rezoolutions/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: New Year’s ReZoolutions
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: New Year’s ReZoolutions
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Craft A Crown
 DTSTART;TZID=America/Chicago:20270102T000000
 DTEND;TZID=America/Chicago:20270103T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:59040d37d277f3dd21ff2fcb61e29d78@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Great-Hall
@@ -285,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:Going Places: Paths\, Routes & Journeys
 DTSTART;TZID=America/Chicago:20270102T000000
 DTEND;TZID=America/Chicago:20270103T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:70687132267f96a661a3db8d81929b8c@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -315,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Dough (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270102T000000
 DTEND;TZID=America/Chicago:20270103T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e4a220f57e5023ff214f402cc9770570@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -345,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270102T000000
 DTEND;TZID=America/Chicago:20270103T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7d5e08bbc54f4e0efe1a6c4f3da939f1@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -375,7 +194,7 @@ BEGIN:VEVENT
 SUMMARY:Legendary Late Hours
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T210000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:6db2abc7ee6e08098887a1784d3d19d6@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family
@@ -401,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Let's Play Magic: The Gathering
 DTSTART;TZID=America/Chicago:20270102T140000
 DTEND;TZID=America/Chicago:20270102T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d6a1e727ba41bad1ee33db424f2aec66@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -432,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Fun: Snowflake Coffee Filter Craft
 DTSTART;TZID=America/Chicago:20270102T140000
 DTEND;TZID=America/Chicago:20270102T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:3efbb2f5e308c93044306a18bf50144d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -457,10 +276,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270102T140000
+DTEND;TZID=America/Chicago:20270102T150000
+DTSTAMP:20270101T162525Z
+UID:94d9bf6b8183fa38913f8797fb91dcd3@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690bcf78e139f78f978f6
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690bcf78e139f78f978f6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Craft A Crown
 DTSTART;TZID=America/Chicago:20270103T000000
 DTEND;TZID=America/Chicago:20270104T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:64dc89b53ed6c72998deb428d0685674@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Great-Hall
@@ -488,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Going Places: Paths\, Routes & Journeys
 DTSTART;TZID=America/Chicago:20270103T000000
 DTEND;TZID=America/Chicago:20270104T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:33c5fa8732f7e332321b3f54134f49d6@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -518,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Dough (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270103T000000
 DTEND;TZID=America/Chicago:20270104T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f33b6f94dd0dbfd5476b92b700abbf90@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -548,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270103T000000
 DTEND;TZID=America/Chicago:20270104T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:cfc854149d999b9e0e8dace728dd1592@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -578,7 +423,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Who Got Next? Tween Game Time
 DTSTART;TZID=America/Chicago:20270103T133000
 DTEND;TZID=America/Chicago:20270103T160000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7a77e7e1611a72b1c9570d296b2a9f51@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -607,7 +452,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] The Artist's Studio at the Library
 DTSTART;TZID=America/Chicago:20270103T140000
 DTEND;TZID=America/Chicago:20270103T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8f0b483adfd4dc765a00bc14b33b7b49@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -635,7 +480,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Children's Craft: Junk Journals
 DTSTART;TZID=America/Chicago:20270103T150000
 DTEND;TZID=America/Chicago:20270103T160000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:74c0abee8c593e9844611b8029294ca8@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -661,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Going Places: Paths\, Routes & Journeys
 DTSTART;TZID=America/Chicago:20270104T000000
 DTEND;TZID=America/Chicago:20270105T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8c60e7705117d0428b9f2eaff7baca7e@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -691,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Dough (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270104T000000
 DTEND;TZID=America/Chicago:20270105T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:2ed3b9eb03030e59cc3df82d16e7933c@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -721,7 +566,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Story Time
 DTSTART;TZID=America/Chicago:20270104T103000
 DTEND;TZID=America/Chicago:20270104T113000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e1e1ad1fce9c9938ebb5961aa5c21275@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -747,7 +592,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Puppet Club: Legler Kids' Puppet Show Spectacular
 DTSTART;TZID=America/Chicago:20270104T140000
 DTEND;TZID=America/Chicago:20270104T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:797041a0d4a8e4ba51208cbf401d96f1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -773,10 +618,62 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Tween Club
+DTSTART;TZID=America/Chicago:20270104T153000
+DTEND;TZID=America/Chicago:20270104T170000
+DTSTAMP:20270101T162525Z
+UID:92c80465cef6eb3f0392a39a2a027b64@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Arts & Crafts\\n\\nJoin this weekly afternoon crafting se
+ ssion for tweens\, enjoy a snack\, play video games and socialize with lib
+ rary friends! For tweens 8 to 13.\\n\\nMore info: https://chipublib.biblio
+ commons.com/events/6b3690cf118a429cd4b8facd
+LOCATION:Logan Square\, 3030 W. Fullerton Ave.\, Chicago\, IL 60647
+URL:https://chipublib.bibliocommons.com/events/6b3690cf118a429cd4b8facd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tween Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Tween Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270104T160000
+DTEND;TZID=America/Chicago:20270104T170000
+DTSTAMP:20270101T162525Z
+UID:10d3b9d2db15edd68f8884b2cd505fc8@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690e07f817b9f77011354
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690e07f817b9f77011354
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Crafts and Things
 DTSTART;TZID=America/Chicago:20270104T163000
 DTEND;TZID=America/Chicago:20270104T173000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:67c5a8414a412b2476b1bd4f3257585c@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -803,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Breastfeeding - WEISSBLUTH PEDIATRICS (SOUTH LOOP)
 DTSTART;TZID=America/Chicago:20270104T180000
 DTEND;TZID=America/Chicago:20270104T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:976bbb9653adfa8ea9774e39e00466f3@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -832,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Story Time
 DTSTART;TZID=America/Chicago:20270105T103000
 DTEND;TZID=America/Chicago:20270105T113000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:14bbe342e787ca0be93e8228870296e2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -863,7 +760,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Tween Book Club
 DTSTART;TZID=America/Chicago:20270105T150000
 DTEND;TZID=America/Chicago:20270105T160000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:32c97b383e3a7503a3015aaf75926254@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -891,7 +788,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] The Artist's Studio at the Library
 DTSTART;TZID=America/Chicago:20270105T153000
 DTEND;TZID=America/Chicago:20270105T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7bb9a03e75b9898fae9f8ca25cc8a13d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -918,7 +815,7 @@ BEGIN:VEVENT
 SUMMARY:Mom and Baby Fitness at Chicago Women's
 DTSTART;TZID=America/Chicago:20270106T000000
 DTEND;TZID=America/Chicago:20270106T010000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:19447a704e7cf07c395bcd996c4d4bd0@family-events-agent
 SEQUENCE:0
 CATEGORIES:parks,baby,infant,recreation,classes
@@ -944,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Mom and Baby Fitness at McKinley
 DTSTART;TZID=America/Chicago:20270106T000000
 DTEND;TZID=America/Chicago:20270106T010000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:bc52d96eccd4d4d3deaaafe5fc7e0cc8@family-events-agent
 SEQUENCE:0
 CATEGORIES:parks,baby,infant,recreation,classes
@@ -970,7 +867,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] CPR and Infant Safety - WEISSBLUTH PEDIATRICS (BUCKTOWN)
 DTSTART;TZID=America/Chicago:20270105T180000
 DTEND;TZID=America/Chicago:20270105T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8706e22a785943a32ed84b6d30c711b6@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -997,10 +894,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] After School STEAM Activities
+DTSTART;TZID=America/Chicago:20270106T043000
+DTEND;TZID=America/Chicago:20270106T173000
+DTSTAMP:20270101T162525Z
+UID:4f88c99ee436c4cf18e28fd4dae5373a@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Storytime\\n\\nJoin us in exploring STEAM (science\, tech
+ nology\, engineering\, art and math) through fun\, hands-on activities. Fo
+ r ages 6 to 13.\\n\\nMore info: https://chipublib.bibliocommons.com/events
+ /6b3690fc7f817b9f7701135f
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b3690fc7f817b9f7701135f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: After School STEAM Activities
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: After School STEAM Activities
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270106T000000
 DTEND;TZID=America/Chicago:20270107T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:83739fe09280d11813a6025fca2e7351@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -1031,7 +954,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270106T000000
 DTEND;TZID=America/Chicago:20270107T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:097f07e17e10a7967bf7e493e3d175f4@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -1061,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] WTTW First Wednesday
 DTSTART;TZID=America/Chicago:20270106T090000
 DTEND;TZID=America/Chicago:20270106T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:c6a7d29cefbde4290d2ffb18e8519cbb@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,adults,all_audiences
@@ -1091,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Computer Basics Class
 DTSTART;TZID=America/Chicago:20270106T110000
 DTEND;TZID=America/Chicago:20270106T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:29396cf085f86cb095f8ba1aca499cc7@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1115,10 +1038,34 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Late Wednesdays: January
+DTSTART;TZID=America/Chicago:20270106T120000
+DTEND;TZID=America/Chicago:20270106T130000
+DTSTAMP:20270101T162525Z
+UID:013010908619b5daf44a634608804b71@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,free,culture,family
+DESCRIPTION:Organizer: National Museum of Mexican Art - Events\\nCost: alw
+ ays free\\nCategory: Arts & Crafts\\n\\nMore info: https://nationalmuseumo
+ fmexicanart.org/events/late-wednesdays-january
+LOCATION:National Museum of Mexican Art
+URL:https://nationalmuseumofmexicanart.org/events/late-wednesdays-january
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Late Wednesdays: January
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Late Wednesdays: January
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] New Year\, New Skills
 DTSTART;TZID=America/Chicago:20270106T161500
 DTEND;TZID=America/Chicago:20270106T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:83f95a157c1a12f24b9ad7fbd6fc623f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1146,7 +1093,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Create a Junk Journal
 DTSTART;TZID=America/Chicago:20270106T183000
 DTEND;TZID=America/Chicago:20270106T193000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:bad49e26a3632ce5ee6959df67a26867@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1177,7 +1124,7 @@ SUMMARY:[FREE] CPR and Infant Safety - WEISSBLUTH PEDIATRICS (NORTHWESTERN
  )
 DTSTART;TZID=America/Chicago:20270106T180000
 DTEND;TZID=America/Chicago:20270106T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:0cc656fdb50213c3773b619ee3afd41e@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -1207,7 +1154,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270107T000000
 DTEND;TZID=America/Chicago:20270108T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:620c11e8fa4631cc4994af8ccd79d272@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -1238,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270107T000000
 DTEND;TZID=America/Chicago:20270108T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:11c728c689d39f16a21d9c06b05b0d37@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -1265,36 +1212,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Tales for Twos and Threes
-DTSTART;TZID=America/Chicago:20270107T103000
-DTEND;TZID=America/Chicago:20270107T111500
-DTSTAMP:20261231T160136Z
-UID:db395d887b00e92b2f280fc0f7edbf0b@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us on Thursday mornings for stories
- \, songs\, and rhymes followed by a simple craft and open play. For childr
- en 18 months to 5 years old with a caregiver.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa1
-LOCATION:Mayfair\, 4400 W. Lawrence Ave.\, Chicago\, IL 60630
-URL:https://chipublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Tales for Twos and Threes
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Tales for Twos and Threes
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Creating Your 2027 Vision Board
 DTSTART;TZID=America/Chicago:20270107T170000
 DTEND;TZID=America/Chicago:20270107T180000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:5374e9f155e0419dac7271de8e79df50@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1321,7 +1242,7 @@ SUMMARY:[FREE] Second Trimester Checklist- WEISSBLUTH PEDIATRICS (NORTHWES
  TERN)
 DTSTART;TZID=America/Chicago:20270107T180000
 DTEND;TZID=America/Chicago:20270107T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:33bf79197110a83a65c693907a94d12c@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -1352,7 +1273,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270108T000000
 DTEND;TZID=America/Chicago:20270109T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8227860241a41340a91c7f75e96032f3@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -1381,7 +1302,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270108T000000
 DTEND;TZID=America/Chicago:20270109T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:84e13e2c4d03904520210e5ba697000a@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -1412,7 +1333,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270108T000000
 DTEND;TZID=America/Chicago:20270109T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ca15b4b691ac0a412e9971ecdcee5fc3@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -1439,10 +1360,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Open Play Time
+DTSTART;TZID=America/Chicago:20270108T100000
+DTEND;TZID=America/Chicago:20270108T110000
+DTSTAMP:20270101T162525Z
+UID:18d245ae544b60893cfcae72417ae1ab@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nJoin us for a drop-in open play time! W
+ e have fun\, educational toys and books available for self-directed play. 
+ For kids 0 to 5 with their caregivers.\\n\\nMore info: https://chipublib.b
+ ibliocommons.com/events/6b369234f78e139f78f97973
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369234f78e139f78f97973
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Open Play Time
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Open Play Time
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Mini Mavericks - Child Enrichment Playdate (FREE)
 DTSTART;TZID=America/Chicago:20270108T084500
 DTEND;TZID=America/Chicago:20270108T101500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:eb856761d8b141beb156879ab4661e1d@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -1470,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Second Friday LEGO® Club
 DTSTART;TZID=America/Chicago:20270108T150000
 DTEND;TZID=America/Chicago:20270108T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:2d57b6f230a3c6613a96e9cb375dc739@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1497,32 +1444,27 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Pokémon Club
-DTSTART;TZID=America/Chicago:20270108T150000
-DTEND;TZID=America/Chicago:20270108T163000
-DTSTAMP:20261231T160136Z
-UID:fa8ff4a52dc03b513bc248235f834c61@family-events-agent
+SUMMARY:[FREE] Mini Building Challenges
+DTSTART;TZID=America/Chicago:20270108T160000
+DTEND;TZID=America/Chicago:20270108T164500
+DTSTAMP:20270101T162525Z
+UID:ea8d5f992ff28f763598844afa01d5df@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
 DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Arts & Crafts\\n\\nJoin Miss Taylor and your fellow train
- ers for an afternoon of everything Pokémon! Each week we have a themed cr
- aft or activity and time to battle. Learn how to play the tabletop card ga
- me (TCG) and put your trainer skills to the test! Materials are provided\,
-  no cards necessary! Please note: No personal trading cards are allowed . 
- Trainers will be notified if/when personal cards are welcome. For ages 6 a
- nd up.\\n\\nMore info: https://chipublib.bibliocommons.com/events/6b33e7f4
- e81fb69af221bedd
-LOCATION:Little Italy\, 1336 W. Taylor St.\, Chicago\, IL 60607
-URL:https://chipublib.bibliocommons.com/events/6b33e7f4e81fb69af221bedd
+ nths\\nCategory: Storytime\\n\\nDrop in and use your imagination to build 
+ different challenges. For ages 6 to 13.\\n\\nMore info: https://chipublib.
+ bibliocommons.com/events/6b369267001b97a7ed2f6be0
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369267001b97a7ed2f6be0
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pokémon Club
+DESCRIPTION:Tomorrow: Mini Building Challenges
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Pokémon Club
+DESCRIPTION:In 2 hours: Mini Building Challenges
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -1530,7 +1472,7 @@ BEGIN:VEVENT
 SUMMARY:Mom and Baby Fitness at Wicker
 DTSTART;TZID=America/Chicago:20270109T000000
 DTEND;TZID=America/Chicago:20270109T010000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:5a6fd89d3080f9c0493d02c4435a3c64@family-events-agent
 SEQUENCE:0
 CATEGORIES:parks,baby,infant,recreation,classes
@@ -1556,7 +1498,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270109T000000
 DTEND;TZID=America/Chicago:20270110T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f5cc3480d9b055e142271767b079ccf2@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -1585,7 +1527,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270109T000000
 DTEND;TZID=America/Chicago:20270110T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:0a9d598114c27b7bc105b9d776e37a11@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -1616,7 +1558,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270109T000000
 DTEND;TZID=America/Chicago:20270110T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9f73d946bb715c9bef1f12d3c2149414@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -1643,36 +1585,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Story Time
-DTSTART;TZID=America/Chicago:20270109T100000
-DTEND;TZID=America/Chicago:20270109T103000
-DTSTAMP:20261231T160136Z
-UID:e7bc92908af4115ea20deebc0f524c61@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and fun for th
- e family! For kids 0 to 5 and their families.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e8185681ad9469c0efb8
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8185681ad9469c0efb8
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Story Time
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Story Time
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Make Your Own Sensory Bottle and Open Pay
 DTSTART;TZID=America/Chicago:20270109T103000
 DTEND;TZID=America/Chicago:20270109T113000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ddf4916102d1ca2f9cb3637ce9ca204d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1698,7 +1614,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Gather ’Round: Story Time Adventures
 DTSTART;TZID=America/Chicago:20270109T110000
 DTEND;TZID=America/Chicago:20270109T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:59f98ca0903ad0d4f15ab0e3fc2313b2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1722,10 +1638,62 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Gaming Tournament
+DTSTART;TZID=America/Chicago:20270109T140000
+DTEND;TZID=America/Chicago:20270109T160000
+DTSTAMP:20270101T162525Z
+UID:f8b9915d713d7b904036ccb4c27fa5e3@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nPut your skills to the test against you
+ r friends in this gaming tournament for kids. Each month features a differ
+ ent video game. For kids 6 and up and their families.\\n\\nMore info: http
+ s://chipublib.bibliocommons.com/events/6b369277e0cb01a67f6b7203
+LOCATION:Legler Regional\, 115 S. Pulaski Rd.\, Chicago\, IL 60624
+URL:https://chipublib.bibliocommons.com/events/6b369277e0cb01a67f6b7203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Gaming Tournament
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Gaming Tournament
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270109T140000
+DTEND;TZID=America/Chicago:20270109T150000
+DTSTAMP:20270101T162525Z
+UID:fc331410fd99beb3b5fd18929ce6be04@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690bcf78e139f78f978f7
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690bcf78e139f78f978f7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Winter Weekends 2027
 DTSTART;TZID=America/Chicago:20270109T090000
 DTEND;TZID=America/Chicago:20270109T110000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d9f213ba05feaf69b05d55b0b726f7b4@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -1753,7 +1721,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270110T000000
 DTEND;TZID=America/Chicago:20270111T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:c7bf34f0fe0fbe8d2acc4cc20c835979@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -1782,7 +1750,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270110T000000
 DTEND;TZID=America/Chicago:20270111T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:16c93c3adb637f032b5dbbae53797e39@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -1813,7 +1781,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Playground (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270110T000000
 DTEND;TZID=America/Chicago:20270111T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:643847ba0aa8c796531be976fa6b5efe@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -1843,7 +1811,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Who Got Next? Tween Game Time
 DTSTART;TZID=America/Chicago:20270110T133000
 DTEND;TZID=America/Chicago:20270110T160000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:a0c094566ae12e99c3b8828fcb37b888@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1872,7 +1840,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Twisted Threads: Fiber Arts Club
 DTSTART;TZID=America/Chicago:20270110T140000
 DTEND;TZID=America/Chicago:20270110T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:fb71621dc952637c89426c5a18cee781@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1899,7 +1867,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] An Introduction to Mindfulness
 DTSTART;TZID=America/Chicago:20270110T140000
 DTEND;TZID=America/Chicago:20270110T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9e2f8c7c32b845f622a79dae92db9b5d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1927,7 +1895,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Stitch Circle
 DTSTART;TZID=America/Chicago:20270110T140000
 DTEND;TZID=America/Chicago:20270110T153000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:970ab9e8557efdda43598cc391f62b71@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -1953,37 +1921,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Parachute Play
-DTSTART;TZID=America/Chicago:20270110T150000
-DTEND;TZID=America/Chicago:20270110T153000
-DTSTAMP:20261231T160136Z
-UID:511d314d2db6074e1570755981312eae@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Music & Dance\\n\\nJoin us for half an hour of songs\, st
- ories and parachute movement! For kids 0 to 5 with their caregivers.\\n\\n
- More info: https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b
- 03f5
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b03f5
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Parachute Play
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Parachute Play
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270111T000000
 DTEND;TZID=America/Chicago:20270112T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:acd6cc4270ee27697baebbea30150249@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -2012,7 +1953,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270111T000000
 DTEND;TZID=America/Chicago:20270112T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f860bad18ed3deba355e813613e9cb4d@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -2043,7 +1984,7 @@ BEGIN:VEVENT
 SUMMARY:Legendary Late Hours
 DTSTART;TZID=America/Chicago:20270111T090000
 DTEND;TZID=America/Chicago:20270111T210000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:78a44cfd8e20f05951f0bca84139df7d@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family
@@ -2066,28 +2007,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Afterschool Board and Video Game Club
+SUMMARY:[FREE] Tween Club
 DTSTART;TZID=America/Chicago:20270111T153000
-DTEND;TZID=America/Chicago:20270111T164500
-DTSTAMP:20261231T160136Z
-UID:6143db009f62f37d2f10689710540559@family-events-agent
+DTEND;TZID=America/Chicago:20270111T170000
+DTSTAMP:20270101T162525Z
+UID:c7ca08da1ef9878a76d18274e9b84bae@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
 DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nJoin us afterschool for a good time playin
- g board games and video games. Some days will be board games\, and some da
- ys will be video games. For ages 6 to 13.\\n\\nMore info: https://chipubli
- b.bibliocommons.com/events/6b33e8ea59f14694f03b0417
-LOCATION:Legler Regional\, 115 S. Pulaski Rd.\, Chicago\, IL 60624
-URL:https://chipublib.bibliocommons.com/events/6b33e8ea59f14694f03b0417
+ nths\\nCategory: Arts & Crafts\\n\\nJoin this weekly afternoon crafting se
+ ssion for tweens\, enjoy a snack\, play video games and socialize with lib
+ rary friends! For tweens 8 to 13.\\n\\nMore info: https://chipublib.biblio
+ commons.com/events/6b3690cf118a429cd4b8face
+LOCATION:Logan Square\, 3030 W. Fullerton Ave.\, Chicago\, IL 60647
+URL:https://chipublib.bibliocommons.com/events/6b3690cf118a429cd4b8face
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Afterschool Board and Video Game Club
+DESCRIPTION:Tomorrow: Tween Club
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Afterschool Board and Video Game Club
+DESCRIPTION:In 2 hours: Tween Club
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -2095,7 +2036,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Mindful Monday
 DTSTART;TZID=America/Chicago:20270111T160000
 DTEND;TZID=America/Chicago:20270111T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e9f0715ac00ccbbc7b0a06beef4d32c9@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2123,10 +2064,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270111T160000
+DTEND;TZID=America/Chicago:20270111T170000
+DTSTAMP:20270101T162525Z
+UID:7cc92df5695b78d3ba2f7287a70bbd00@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690e07f817b9f77011355
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690e07f817b9f77011355
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Preparing For Great Sleep for You and Your Baby (BUCKTOWN)
 DTSTART;TZID=America/Chicago:20270111T180000
 DTEND;TZID=America/Chicago:20270111T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:3088154ecca879b209474a8703893165@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -2156,7 +2123,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Fun: Building Activities
 DTSTART;TZID=America/Chicago:20270112T153000
 DTEND;TZID=America/Chicago:20270112T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:6e8c85686073d646843471a454dd2330@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2181,10 +2148,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270112T161500
+DTEND;TZID=America/Chicago:20270112T173000
+DTSTAMP:20270101T162525Z
+UID:850d0f52477567ba014af9318670b173@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
+ onths\\nCategory: STEM\\n\\nThis drop-in program is for LEGO aficionados w
+ ho enjoy building and developing STEAM (science\, technology\, engineering
+ \, arts and math) skills. For kids 4 to 13.\\n\\nMore info: https://chipub
+ lib.bibliocommons.com/events/6b36a98fc03e63a7982216a7
+LOCATION:Manning\, 6 S. Hoyne Ave.\, Chicago\, IL 60612
+URL:https://chipublib.bibliocommons.com/events/6b36a98fc03e63a7982216a7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Breastfeeding - WEISSBLUTH PEDIATRICS (NORTHWESTERN)
 DTSTART;TZID=America/Chicago:20270112T180000
 DTEND;TZID=America/Chicago:20270112T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:710525c5d4e1d919ccb9fd3150b57dfd@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -2211,10 +2204,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] After School STEAM Activities
+DTSTART;TZID=America/Chicago:20270113T043000
+DTEND;TZID=America/Chicago:20270113T173000
+DTSTAMP:20270101T162525Z
+UID:7a77207ffa4994a6a06333186cad8628@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Storytime\\n\\nJoin us in exploring STEAM (science\, tech
+ nology\, engineering\, art and math) through fun\, hands-on activities. Fo
+ r ages 6 to 13.\\n\\nMore info: https://chipublib.bibliocommons.com/events
+ /6b3690fc7f817b9f77011360
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b3690fc7f817b9f77011360
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: After School STEAM Activities
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: After School STEAM Activities
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270113T000000
 DTEND;TZID=America/Chicago:20270114T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8337fc1397a38303ff2958e79125c0b1@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -2244,7 +2263,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270113T000000
 DTEND;TZID=America/Chicago:20270114T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e7101d1b65722d7c081d2f279292b221@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -2273,7 +2292,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270113T000000
 DTEND;TZID=America/Chicago:20270114T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:6dddd6bce78c92e62c3674aeb6f79898@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -2304,7 +2323,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Illinois Free Wednesday
 DTSTART;TZID=America/Chicago:20270113T090000
 DTEND;TZID=America/Chicago:20270113T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:b51e9f1f7bc292ffc95ed8c1e23814cc@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,adults,all_audiences
@@ -2329,7 +2348,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Computer Basics Class
 DTSTART;TZID=America/Chicago:20270113T110000
 DTEND;TZID=America/Chicago:20270113T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:70fd23ed421672b425840a03a1ee9483@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2356,7 +2375,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Cut\, Paste\, Create
 DTSTART;TZID=America/Chicago:20270113T160000
 DTEND;TZID=America/Chicago:20270113T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:a9e74bdc920d9ab0543f551746774d68@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2386,7 +2405,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] 2\,3\,4: Percussion Beat Basics
 DTSTART;TZID=America/Chicago:20270113T161500
 DTEND;TZID=America/Chicago:20270113T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:b6e7eb391d3a4a4c3b0f18bc502dfa1d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2414,7 +2433,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] A Snowy Town
 DTSTART;TZID=America/Chicago:20270113T163000
 DTEND;TZID=America/Chicago:20270113T173000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:929d6f62db030498e17a6d7da37f88c2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2440,7 +2459,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] The Artist's Studio at the Library
 DTSTART;TZID=America/Chicago:20270113T170000
 DTEND;TZID=America/Chicago:20270113T180000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e6ee16682b3aba82895c0a07abf60a03@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2469,7 +2488,7 @@ SUMMARY:[FREE] Newborn Care: First 48 Hours & Beyond- WEISSBLUTH PEDIATRIC
  S (BUCKT…
 DTSTART;TZID=America/Chicago:20270113T180000
 DTEND;TZID=America/Chicago:20270113T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:86c2b75d6c149c1d44f25c4ca754631b@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -2500,7 +2519,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270114T000000
 DTEND;TZID=America/Chicago:20270115T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7e4b6d14499950669388e7feef2a463e@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -2530,7 +2549,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270114T000000
 DTEND;TZID=America/Chicago:20270115T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:76b51b56a3d1be57663642e7ac1a0094@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -2559,7 +2578,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270114T000000
 DTEND;TZID=America/Chicago:20270115T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:692e5a283e7910104e091b9d20c19cfa@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -2587,62 +2606,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Tales for Twos and Threes
-DTSTART;TZID=America/Chicago:20270114T103000
-DTEND;TZID=America/Chicago:20270114T111500
-DTSTAMP:20261231T160136Z
-UID:ed10ea0b7cfe75a3700b93f76d75be07@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us on Thursday mornings for stories
- \, songs\, and rhymes followed by a simple craft and open play. For childr
- en 18 months to 5 years old with a caregiver.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa2
-LOCATION:Mayfair\, 4400 W. Lawrence Ave.\, Chicago\, IL 60630
-URL:https://chipublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa2
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Tales for Twos and Threes
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Tales for Twos and Threes
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Preschool Story Time and Play Group
-DTSTART;TZID=America/Chicago:20270114T103000
-DTEND;TZID=America/Chicago:20270114T113000
-DTSTAMP:20261231T160136Z
-UID:650952808ad0d5ccce8fb08c246d5fa3@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and play acti
- vities. For children 3 to 5 and their caregivers . Lola Loves Stories\\n\
- \nMore info: https://chipublib.bibliocommons.com/events/6b33e6287825e56fab
- bfe03a
-LOCATION:Budlong Woods\, 5630 N. Lincoln Ave.\, Chicago\, IL 60659
-URL:https://chipublib.bibliocommons.com/events/6b33e6287825e56fabbfe03a
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Preschool Story Time and Play Group
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Preschool Story Time and Play Group
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Family Story Time
 DTSTART;TZID=America/Chicago:20270114T110000
 DTEND;TZID=America/Chicago:20270114T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:846f5486b24063c4c71db6e90dfbe8c2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2668,39 +2635,11 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] LEGO® at the Library
-DTSTART;TZID=America/Chicago:20270114T160000
-DTEND;TZID=America/Chicago:20270114T170000
-DTSTAMP:20261231T160136Z
-UID:2e86667d9062e234f9945296667af444@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: STEM\\n\\nDo you like building different objects and maki
- ng your imagination come to life? If so\, drop in for some open play time 
- with our collection of LEGO bricks! Afterwards\, we will display your crea
- tion in the library. We supply the LEGO bricks\; you supply the imaginatio
- n! For kids 5 and up.\\n\\nMore info: https://chipublib.bibliocommons.com/
- events/6b33eca5a31c88945d4a7c01
-LOCATION:Edgewater\, 6000 N. Broadway St.\, Chicago\, IL 60660
-URL:https://chipublib.bibliocommons.com/events/6b33eca5a31c88945d4a7c01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: LEGO® at the Library
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: LEGO® at the Library
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] BABY ON BOARD: Infant Car Seat Safety - WEISSBLUTH PEDIATRI
  CS (SOUT…
 DTSTART;TZID=America/Chicago:20270114T180000
 DTEND;TZID=America/Chicago:20270114T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d8a94064be38a979fb62e69d4ea9db98@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -2731,7 +2670,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270115T000000
 DTEND;TZID=America/Chicago:20270116T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7f20076afc8518f89e0f2bb57ad45dc4@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -2761,7 +2700,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270115T000000
 DTEND;TZID=America/Chicago:20270116T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d786d9260fbd66ac7452fc44ce93ec70@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -2790,7 +2729,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270115T000000
 DTEND;TZID=America/Chicago:20270116T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ddf43e4d167f833628ae358268c65229@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -2818,29 +2757,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Book Builders
+SUMMARY:[FREE] Open Play Time
 DTSTART;TZID=America/Chicago:20270115T100000
 DTEND;TZID=America/Chicago:20270115T110000
-DTSTAMP:20261231T160136Z
-UID:12980466dbcabde4f48937f9d9bb67ee@family-events-agent
+DTSTAMP:20270101T162525Z
+UID:e67ea04efa7dbaac889bd5b49e54aed3@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for a 30-minute story time follow
- ed by 30 minutes of building play. For kids 2 to 5 and their families.\\n
- \\nMore info: https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945
- d4a7c0c
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945d4a7c0c
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nJoin us for a drop-in open play time! W
+ e have fun\, educational toys and books available for self-directed play. 
+ For kids 0 to 5 with their caregivers.\\n\\nMore info: https://chipublib.b
+ ibliocommons.com/events/6b369234f78e139f78f97974
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369234f78e139f78f97974
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Book Builders
+DESCRIPTION:Tomorrow: Open Play Time
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Book Builders
+DESCRIPTION:In 2 hours: Open Play Time
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -2848,7 +2786,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Music and Movement Story Time with Ms. My
 DTSTART;TZID=America/Chicago:20270115T110000
 DTEND;TZID=America/Chicago:20270115T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:943c4f3adbb983209ac8c9a746d57935@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -2879,7 +2817,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Mini Mavericks - Child Enrichment Playdate (FREE)
 DTSTART;TZID=America/Chicago:20270115T084500
 DTEND;TZID=America/Chicago:20270115T101500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:414c1dad2a2ae4db6c6b860e35ce5fcd@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -2904,40 +2842,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Pokémon Club
-DTSTART;TZID=America/Chicago:20270115T150000
-DTEND;TZID=America/Chicago:20270115T163000
-DTSTAMP:20261231T160136Z
-UID:25242f6f194fc85962955e0eb5d93d75@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Arts & Crafts\\n\\nJoin Miss Taylor and your fellow train
- ers for an afternoon of everything Pokémon! Each week we have a themed cr
- aft or activity and time to battle. Learn how to play the tabletop card ga
- me (TCG) and put your trainer skills to the test! Materials are provided\,
-  no cards necessary! Please note: No personal trading cards are allowed . 
- Trainers will be notified if/when personal cards are welcome. For ages 6 a
- nd up.\\n\\nMore info: https://chipublib.bibliocommons.com/events/6b33e7f4
- e81fb69af221bede
-LOCATION:Little Italy\, 1336 W. Taylor St.\, Chicago\, IL 60607
-URL:https://chipublib.bibliocommons.com/events/6b33e7f4e81fb69af221bede
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pokémon Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Pokémon Club
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270116T000000
 DTEND;TZID=America/Chicago:20270117T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9d7b3b6c657e2aa290eb5e1086b556bb@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -2967,7 +2875,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270116T000000
 DTEND;TZID=America/Chicago:20270117T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:1be4d1212f627408c46ac14692796023@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -2996,7 +2904,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270116T000000
 DTEND;TZID=America/Chicago:20270117T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:600fe9ddf8a59a35b911288cb00c3166@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -3024,59 +2932,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Story Time
-DTSTART;TZID=America/Chicago:20270116T100000
-DTEND;TZID=America/Chicago:20270116T103000
-DTSTAMP:20261231T160136Z
-UID:e7779783825eb0f570816ea8f506b7d4@family-events-agent
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270116T140000
+DTEND;TZID=America/Chicago:20270116T150000
+DTSTAMP:20270101T162525Z
+UID:30935a567e6affa0e7ffe52fd25081a5@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
 DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and fun for th
- e family! For kids 0 to 5 and their families.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e8185681ad9469c0efb9
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8185681ad9469c0efb9
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690bcf78e139f78f978f8
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690bcf78e139f78f978f8
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Story Time
+DESCRIPTION:Tomorrow: LEGO® Club
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Story Time
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Curious Kids Club
-DTSTART;TZID=America/Chicago:20270116T130000
-DTEND;TZID=America/Chicago:20270116T134500
-DTSTAMP:20261231T160136Z
-UID:3866fe54f8aed71cc369d0ef64befee3@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nIn this program\, we will explore owls and
-  their digestive systems. Then we will see if we can figure out what our o
- wl ate for dinner by piecing together a skeleton. For kids 7 to 13. How to
-  Attend Register by 1:00 p.m. Saturday\, January 16. Chicago Public Librar
- y cannot collect personal information online from kids 0 to 13. A parent o
- r guardian’s email address must be used to register. As a reminder\, sch
- ool email addresses may block external emails such as those from CPL. Due 
- to space limitation\\n\\nMore info: https://chipublib.bibliocommons.com/ev
- ents/6b33f3c3a1a4bb9c8159aec2
-LOCATION:West Town\, 1625 W. Chicago Ave.\, Chicago\, IL 60622
-URL:https://chipublib.bibliocommons.com/events/6b33f3c3a1a4bb9c8159aec2
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Curious Kids Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Curious Kids Club
+DESCRIPTION:In 2 hours: LEGO® Club
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -3084,7 +2961,7 @@ BEGIN:VEVENT
 SUMMARY:Dozin' with the Dinos
 DTSTART;TZID=America/Chicago:20270116T180000
 DTEND;TZID=America/Chicago:20270117T090000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:6040232213717b6049b2a6210e1edf5b@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,kids_families
@@ -3121,7 +2998,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270117T000000
 DTEND;TZID=America/Chicago:20270118T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:b47f5fba09cd4b9bed3b7300c5a553bd@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -3151,7 +3028,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270117T000000
 DTEND;TZID=America/Chicago:20270118T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:8ccd388c75ed815e6a87da04880b4463@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -3180,7 +3057,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270117T000000
 DTEND;TZID=America/Chicago:20270118T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9134e38bd6cf4d1eae74736ed943d6d9@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -3211,7 +3088,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Who Got Next? Tween Game Time
 DTSTART;TZID=America/Chicago:20270117T133000
 DTEND;TZID=America/Chicago:20270117T160000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:872413142606b04a6d7918ee660c79f3@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3237,37 +3114,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Parachute Play
-DTSTART;TZID=America/Chicago:20270117T150000
-DTEND;TZID=America/Chicago:20270117T153000
-DTSTAMP:20261231T160136Z
-UID:611b029f722dce9f05498db1298aad56@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Music & Dance\\n\\nJoin us for half an hour of songs\, st
- ories and parachute movement! For kids 0 to 5 with their caregivers.\\n\\n
- More info: https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b
- 03f6
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b03f6
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Parachute Play
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Parachute Play
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Infant Massage Group Series / January 17 - February 14
 DTSTART;TZID=America/Chicago:20270117T100000
 DTEND;TZID=America/Chicago:20270117T111500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:3e5f2e87a236fef4194ce75f2bc27845@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3297,7 +3147,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270118T000000
 DTEND;TZID=America/Chicago:20270119T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:be707f47c2af725e8cff8b95d594e153@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -3327,7 +3177,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270118T000000
 DTEND;TZID=America/Chicago:20270119T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:aaaf8082d47211f7c138c565f7b787ed@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -3356,7 +3206,7 @@ BEGIN:VEVENT
 SUMMARY:Sculpture with Visiting Artist Derek Moore
 DTSTART;TZID=America/Chicago:20270118T000000
 DTEND;TZID=America/Chicago:20270119T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:a78d5cf04e923b74f4538363c769d8f1@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -3381,10 +3231,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270118T160000
+DTEND;TZID=America/Chicago:20270118T170000
+DTSTAMP:20270101T162525Z
+UID:ad72571d6f04049d45eaa840aacb1cf5@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690e07f817b9f77011356
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690e07f817b9f77011356
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Preparing For Great Sleep for You and Your Baby (BUCKTOWN)
 DTSTART;TZID=America/Chicago:20270118T180000
 DTEND;TZID=America/Chicago:20270118T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:21895c8dd2e37114449c6db5abc694f2@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3414,7 +3290,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] The Artist's Studio at the Library
 DTSTART;TZID=America/Chicago:20270119T153000
 DTEND;TZID=America/Chicago:20270119T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:1610d4f35fb85006c13c36cabf76206b@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3441,7 +3317,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] LEGO® at the Library
 DTSTART;TZID=America/Chicago:20270119T160000
 DTEND;TZID=America/Chicago:20270119T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:90e84b27dc26ffc5feef279b8bb4f97f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3469,7 +3345,7 @@ SUMMARY:[FREE] Newborn Care: First 48 Hours & Beyond- WEISSBLUTH PEDIATRIC
  S (SOUTH…
 DTSTART;TZID=America/Chicago:20270119T180000
 DTEND;TZID=America/Chicago:20270119T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:4f4da96a086fd15504fc71193b69e096@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3497,10 +3373,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] After School STEAM Activities
+DTSTART;TZID=America/Chicago:20270120T043000
+DTEND;TZID=America/Chicago:20270120T173000
+DTSTAMP:20270101T162525Z
+UID:782115ba4e9cfba41efb02d0c240b395@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Storytime\\n\\nJoin us in exploring STEAM (science\, tech
+ nology\, engineering\, art and math) through fun\, hands-on activities. Fo
+ r ages 6 to 13.\\n\\nMore info: https://chipublib.bibliocommons.com/events
+ /6b3690fc7f817b9f77011361
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b3690fc7f817b9f77011361
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: After School STEAM Activities
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: After School STEAM Activities
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270120T000000
 DTEND;TZID=America/Chicago:20270121T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:eff0db24b5e41dd7fbe63e6e470fc7d6@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -3530,7 +3432,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270120T000000
 DTEND;TZID=America/Chicago:20270121T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:4881afe98b26d94b2f7c999420b36d28@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -3556,10 +3458,41 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Painting Studio (Hourly Programming)
+DTSTART;TZID=America/Chicago:20270120T000000
+DTEND;TZID=America/Chicago:20270121T000000
+DTSTAMP:20270101T162525Z
+UID:d733b02de7e44a1f017774dd1b09c048@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,children,play,toddler,family,Art-Studio
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nExplore different painting methods in t
+ his workshop for all ages. Paint anything from large-scale collaborative w
+ orks to mini masterpieces you can take home!  All Ages Workshop Times Mo
+ nday\, Wednesday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sun
+ day: 10:30\, 11:30\, 12:30\, 1:30\, 2:30\, 3:30 Space is limited in Art St
+ udio\, Pritzker Playspace\, and Tinkering Lab. Free passes are available 1
+  hour \\n\\nMore info: https://www.chicagochildrensmuseum.org/program-cale
+ ndar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Painting Studio (Hourly Programming)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Painting Studio (Hourly Programming)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Illinois Free Wednesday
 DTSTART;TZID=America/Chicago:20270120T090000
 DTEND;TZID=America/Chicago:20270120T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:dae1b2ad450c09331849840a654b49b8@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,adults,all_audiences
@@ -3584,7 +3517,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Computer Basics Class
 DTSTART;TZID=America/Chicago:20270120T110000
 DTEND;TZID=America/Chicago:20270120T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:72be51f8a489029af657c6c5c8eef0cb@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3611,7 +3544,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] LEGO® Club
 DTSTART;TZID=America/Chicago:20270120T160000
 DTEND;TZID=America/Chicago:20270120T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f59bf0a25a14e05db0bb84c8216fb0c3@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3641,7 +3574,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Breastfeeding - WEISSBLUTH PEDIATRICS (BUCKTOWN)
 DTSTART;TZID=America/Chicago:20270120T180000
 DTEND;TZID=America/Chicago:20270120T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f336cfea2e427dd7cfbd7d8fea413522@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3667,54 +3600,92 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Tales for Twos and Threes
-DTSTART;TZID=America/Chicago:20270121T103000
-DTEND;TZID=America/Chicago:20270121T111500
-DTSTAMP:20261231T160136Z
-UID:bd6c966d8111657b643806115e9ab624@family-events-agent
+SUMMARY:Cardboard Lab (Hourly Programming)
+DTSTART;TZID=America/Chicago:20270121T000000
+DTEND;TZID=America/Chicago:20270122T000000
+DTSTAMP:20270101T162525Z
+UID:73e78837e8868641689b6a901811c958@family-events-agent
 SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us on Thursday mornings for stories
- \, songs\, and rhymes followed by a simple craft and open play. For childr
- en 18 months to 5 years old with a caregiver.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa3
-LOCATION:Mayfair\, 4400 W. Lawrence Ave.\, Chicago\, IL 60630
-URL:https://chipublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa3
+CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nWhat can you create using cardboard? Can you ma
+ ke it strong? Soft? Smooth or bumpy? Explore cardboard like an engineer! C
+ ardboard Lab is sponsored by Chompshop. Ages 2 and up Workshop Times Wedne
+ sday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sunday: 10:30\,
+  11:30\, 12:30\, 1:30\, 2:30\, 3:30 Closed Mondays Space is limited in Art
+  Studio and Tinkering Lab. Free passes are available 1 hour before \\n\\nM
+ ore info: https://www.chicagochildrensmuseum.org/program-calendar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Tales for Twos and Threes
+DESCRIPTION:Tomorrow: Cardboard Lab (Hourly Programming)
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Tales for Twos and Threes
+DESCRIPTION:In 2 hours: Cardboard Lab (Hourly Programming)
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Preschool Story Time and Play Group
-DTSTART;TZID=America/Chicago:20270121T103000
-DTEND;TZID=America/Chicago:20270121T113000
-DTSTAMP:20261231T160136Z
-UID:6f88c880b46eae675180080cb0775f6b@family-events-agent
+SUMMARY:Light and Shadows
+DTSTART;TZID=America/Chicago:20270121T000000
+DTEND;TZID=America/Chicago:20270122T000000
+DTSTAMP:20270101T162525Z
+UID:f8d0e30fce91e8ad0f036e50501ae764@family-events-agent
 SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and play acti
- vities. For children 3 to 5 and their caregivers . Lola Loves Stories\\n\
- \nMore info: https://chipublib.bibliocommons.com/events/6b33e6287825e56fab
- bfe03b
-LOCATION:Budlong Woods\, 5630 N. Lincoln Ave.\, Chicago\, IL 60659
-URL:https://chipublib.bibliocommons.com/events/6b33e6287825e56fabbfe03b
+CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nDiscover the wonder of light and shadow
+ ! Little ones are invited to shine\, reflect\, layer\, and explore how lig
+ ht transforms the world around them. Through hands-on play\, children can 
+ slow down\, look closely\, experiment\, and make surprising discoveries wh
+ ile building curiosity and early science skills.\\n\\nMore info: https://w
+ ww.chicagochildrensmuseum.org/program-calendar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Preschool Story Time and Play Group
+DESCRIPTION:Tomorrow: Light and Shadows
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Preschool Story Time and Play Group
+DESCRIPTION:In 2 hours: Light and Shadows
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Painting Studio (Hourly Programming)
+DTSTART;TZID=America/Chicago:20270121T000000
+DTEND;TZID=America/Chicago:20270122T000000
+DTSTAMP:20270101T162525Z
+UID:058967f6fc889ff082841196c1b45fb1@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,children,play,toddler,family,Art-Studio
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nExplore different painting methods in t
+ his workshop for all ages. Paint anything from large-scale collaborative w
+ orks to mini masterpieces you can take home!  All Ages Workshop Times Mo
+ nday\, Wednesday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sun
+ day: 10:30\, 11:30\, 12:30\, 1:30\, 2:30\, 3:30 Space is limited in Art St
+ udio\, Pritzker Playspace\, and Tinkering Lab. Free passes are available 1
+  hour \\n\\nMore info: https://www.chicagochildrensmuseum.org/program-cale
+ ndar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Painting Studio (Hourly Programming)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Painting Studio (Hourly Programming)
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -3722,7 +3693,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Story Time
 DTSTART;TZID=America/Chicago:20270121T110000
 DTEND;TZID=America/Chicago:20270121T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ac6492d54a68a5e56d63c8872f6ebed1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3752,7 +3723,7 @@ SUMMARY:[FREE] CPR and Infant Safety - WEISSBLUTH PEDIATRICS (NORTHWESTERN
  )
 DTSTART;TZID=America/Chicago:20270121T180000
 DTEND;TZID=America/Chicago:20270121T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:20ffe4e09be55b67507e3a211d86b32a@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3779,119 +3750,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cardboard Lab (Hourly Programming)
-DTSTART;TZID=America/Chicago:20270122T000000
-DTEND;TZID=America/Chicago:20270123T000000
-DTSTAMP:20261231T160136Z
-UID:be2767c41ef7ef2faa41efe3c0658020@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: STEM\\n\\nWhat can you create using cardboard? Can you ma
- ke it strong? Soft? Smooth or bumpy? Explore cardboard like an engineer! C
- ardboard Lab is sponsored by Chompshop. Ages 2 and up Workshop Times Wedne
- sday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sunday: 10:30\,
-  11:30\, 12:30\, 1:30\, 2:30\, 3:30 Closed Mondays Space is limited in Art
-  Studio and Tinkering Lab. Free passes are available 1 hour before \\n\\nM
- ore info: https://www.chicagochildrensmuseum.org/program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Cardboard Lab (Hourly Programming)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Cardboard Lab (Hourly Programming)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Light and Shadows
-DTSTART;TZID=America/Chicago:20270122T000000
-DTEND;TZID=America/Chicago:20270123T000000
-DTSTAMP:20261231T160136Z
-UID:eafc37a00da85fc2ac4302669075ffa5@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Play & Games\\n\\nDiscover the wonder of light and shadow
- ! Little ones are invited to shine\, reflect\, layer\, and explore how lig
- ht transforms the world around them. Through hands-on play\, children can 
- slow down\, look closely\, experiment\, and make surprising discoveries wh
- ile building curiosity and early science skills.\\n\\nMore info: https://w
- ww.chicagochildrensmuseum.org/program-calendar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Light and Shadows
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Light and Shadows
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Painting Studio (Hourly Programming)
-DTSTART;TZID=America/Chicago:20270122T000000
-DTEND;TZID=America/Chicago:20270123T000000
-DTSTAMP:20261231T160136Z
-UID:9d0583799c6edbdf712df7a3d37dea92@family-events-agent
-SEQUENCE:0
-CATEGORIES:museum,children,play,toddler,family,Art-Studio
-DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
- : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
- nths\\nCategory: Play & Games\\n\\nExplore different painting methods in t
- his workshop for all ages. Paint anything from large-scale collaborative w
- orks to mini masterpieces you can take home!  All Ages Workshop Times Mo
- nday\, Wednesday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sun
- day: 10:30\, 11:30\, 12:30\, 1:30\, 2:30\, 3:30 Space is limited in Art St
- udio\, Pritzker Playspace\, and Tinkering Lab. Free passes are available 1
-  hour \\n\\nMore info: https://www.chicagochildrensmuseum.org/program-cale
- ndar
-LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
-URL:https://www.chicagochildrensmuseum.org/program-calendar
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Painting Studio (Hourly Programming)
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Painting Studio (Hourly Programming)
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Book Builders
+SUMMARY:[FREE] Open Play Time
 DTSTART;TZID=America/Chicago:20270122T100000
 DTEND;TZID=America/Chicago:20270122T110000
-DTSTAMP:20261231T160136Z
-UID:fe9ba08289cacad076b1347db095d23b@family-events-agent
+DTSTAMP:20270101T162525Z
+UID:ef7bf35610e5977f383bc710836f49dd@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for a 30-minute story time follow
- ed by 30 minutes of building play. For kids 2 to 5 and their families.\\n
- \\nMore info: https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945
- d4a7c0d
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945d4a7c0d
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nJoin us for a drop-in open play time! W
+ e have fun\, educational toys and books available for self-directed play. 
+ For kids 0 to 5 with their caregivers.\\n\\nMore info: https://chipublib.b
+ ibliocommons.com/events/6b369234f78e139f78f97975
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369234f78e139f78f97975
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Book Builders
+DESCRIPTION:Tomorrow: Open Play Time
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Book Builders
+DESCRIPTION:In 2 hours: Open Play Time
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -3899,7 +3779,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Mini Mavericks - Child Enrichment Playdate (FREE)
 DTSTART;TZID=America/Chicago:20270122T084500
 DTEND;TZID=America/Chicago:20270122T101500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:5209d7ed3495cb37e41dab4ae02801c6@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -3924,40 +3804,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Pokémon Club
-DTSTART;TZID=America/Chicago:20270122T150000
-DTEND;TZID=America/Chicago:20270122T163000
-DTSTAMP:20261231T160136Z
-UID:890141968e1162af81c95a4d7f1ba9c0@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Arts & Crafts\\n\\nJoin Miss Taylor and your fellow train
- ers for an afternoon of everything Pokémon! Each week we have a themed cr
- aft or activity and time to battle. Learn how to play the tabletop card ga
- me (TCG) and put your trainer skills to the test! Materials are provided\,
-  no cards necessary! Please note: No personal trading cards are allowed . 
- Trainers will be notified if/when personal cards are welcome. For ages 6 a
- nd up.\\n\\nMore info: https://chipublib.bibliocommons.com/events/6b33e7f4
- e81fb69af221bedf
-LOCATION:Little Italy\, 1336 W. Taylor St.\, Chicago\, IL 60607
-URL:https://chipublib.bibliocommons.com/events/6b33e7f4e81fb69af221bedf
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pokémon Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Pokémon Club
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] STEAM Club
 DTSTART;TZID=America/Chicago:20270122T153000
 DTEND;TZID=America/Chicago:20270122T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e3dbc99c5671ba23fa85260bb4520d29@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -3983,10 +3833,35 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Mini Building Challenges
+DTSTART;TZID=America/Chicago:20270122T160000
+DTEND;TZID=America/Chicago:20270122T164500
+DTSTAMP:20270101T162525Z
+UID:0669e134f49336d534fa0d5e3734aeb2@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Storytime\\n\\nDrop in and use your imagination to build 
+ different challenges. For ages 6 to 13.\\n\\nMore info: https://chipublib.
+ bibliocommons.com/events/6b369267001b97a7ed2f6be1
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369267001b97a7ed2f6be1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Mini Building Challenges
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Mini Building Challenges
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270123T000000
 DTEND;TZID=America/Chicago:20270124T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:3d26a331349bc08f89ecd5129c780596@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -4016,7 +3891,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270123T000000
 DTEND;TZID=America/Chicago:20270124T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:790f836b6adbf9871ac80e0b88f3d41f@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -4045,7 +3920,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270123T000000
 DTEND;TZID=America/Chicago:20270124T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:85b5229b3ddc8571c186f273fd9f00cb@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -4073,36 +3948,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Story Time
-DTSTART;TZID=America/Chicago:20270123T100000
-DTEND;TZID=America/Chicago:20270123T103000
-DTSTAMP:20261231T160136Z
-UID:4487f19f294a935048e53dfd54e14757@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and fun for th
- e family! For kids 0 to 5 and their families.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e8185681ad9469c0efba
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8185681ad9469c0efba
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Story Time
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Story Time
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Saturday Story Time
 DTSTART;TZID=America/Chicago:20270123T103000
 DTEND;TZID=America/Chicago:20270123T111500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:89d2b044676da7abc19187c94242a509@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4127,7 +3976,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Gather ’Round: Story Time Adventures
 DTSTART;TZID=America/Chicago:20270123T110000
 DTEND;TZID=America/Chicago:20270123T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:45176a7538e2895c41fc8bcc3789953f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4151,10 +4000,36 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270123T140000
+DTEND;TZID=America/Chicago:20270123T150000
+DTSTAMP:20270101T162525Z
+UID:9add38a174ae6e18c71c42d683b4b92b@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690bcf78e139f78f978f9
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690bcf78e139f78f978f9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] Crafternoon
 DTSTART;TZID=America/Chicago:20270123T140000
 DTEND;TZID=America/Chicago:20270123T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f60f86e02cef498b55f3c891c287a26a@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4180,7 +4055,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Read\, Write\, Draw
 DTSTART;TZID=America/Chicago:20270123T140000
 DTEND;TZID=America/Chicago:20270123T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:464d1882cb514b6f54fee6756073ee29@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4205,7 +4080,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Winter Weekends 2027
 DTSTART;TZID=America/Chicago:20270123T090000
 DTEND;TZID=America/Chicago:20270123T110000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d1f9cfc608fb99c844185c5ee23f49ac@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -4233,7 +4108,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270124T000000
 DTEND;TZID=America/Chicago:20270125T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:4ca0fc749be8a3a54852cbd89a0b0b27@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -4263,7 +4138,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270124T000000
 DTEND;TZID=America/Chicago:20270125T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:95195411e79946b7cf2a3bc1cb4432f4@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -4292,7 +4167,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270124T000000
 DTEND;TZID=America/Chicago:20270125T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:2b45eab1bb13b1304591b7fa35116b16@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -4320,64 +4195,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Stories Come Alive Workshop with Lifeline Theatre
-DTSTART;TZID=America/Chicago:20270124T140000
-DTEND;TZID=America/Chicago:20270124T150000
-DTSTAMP:20261231T160136Z
-UID:7b2352f1eae4acd031b4033b9b8073a0@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
- onths\\nCategory: Storytime\\n\\nJoin Lifeline Theatre for a Stories Come 
- Alive workshop featuring the book\, Click\, Clack\, Moo: Cows That Type . 
- A Lifeline Theatre teaching artist leads an interactive storytelling sessi
- on and theater games. For kids 4 to 10 and their caregivers.\\n\\nMore inf
- o: https://chipublib.bibliocommons.com/events/6b33fc92118a429cd4b8aef0
-LOCATION:Budlong Woods\, 5630 N. Lincoln Ave.\, Chicago\, IL 60659
-URL:https://chipublib.bibliocommons.com/events/6b33fc92118a429cd4b8aef0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Stories Come Alive Workshop with Lifeline Theatre
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Stories Come Alive Workshop with Lifeline Theatre
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Parachute Play
-DTSTART;TZID=America/Chicago:20270124T150000
-DTEND;TZID=America/Chicago:20270124T153000
-DTSTAMP:20261231T160136Z
-UID:e17d0017d8e3abd62d1643e390c81843@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Music & Dance\\n\\nJoin us for half an hour of songs\, st
- ories and parachute movement! For kids 0 to 5 with their caregivers.\\n\\n
- More info: https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b
- 03f7
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8ba59f14694f03b03f7
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Parachute Play
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Parachute Play
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270125T000000
 DTEND;TZID=America/Chicago:20270126T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:6c3443bca8a7c4bc287f229a9a7c5c3e@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -4406,7 +4227,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270125T000000
 DTEND;TZID=America/Chicago:20270126T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:c64f4f5f92caf9420a0b5abb5ecaffb7@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -4437,7 +4258,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Cardboard Engineering
 DTSTART;TZID=America/Chicago:20270125T153000
 DTEND;TZID=America/Chicago:20270125T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:995d53f9379e9888a06eea073f3d293d@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4463,10 +4284,62 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Tween Club
+DTSTART;TZID=America/Chicago:20270125T153000
+DTEND;TZID=America/Chicago:20270125T170000
+DTSTAMP:20270101T162525Z
+UID:95518e1f80f394ec3e2fbff81a4ba9c6@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Arts & Crafts\\n\\nJoin this weekly afternoon crafting se
+ ssion for tweens\, enjoy a snack\, play video games and socialize with lib
+ rary friends! For tweens 8 to 13.\\n\\nMore info: https://chipublib.biblio
+ commons.com/events/6b3690cf118a429cd4b8facf
+LOCATION:Logan Square\, 3030 W. Fullerton Ave.\, Chicago\, IL 60647
+URL:https://chipublib.bibliocommons.com/events/6b3690cf118a429cd4b8facf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Tween Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Tween Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270125T160000
+DTEND;TZID=America/Chicago:20270125T170000
+DTSTAMP:20270101T162525Z
+UID:a209c455e4c57044cf39747a44086cd9@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690e07f817b9f77011357
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690e07f817b9f77011357
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FREE] D.I.Y. Project: Bath Bombs
 DTSTART;TZID=America/Chicago:20270125T170000
 DTEND;TZID=America/Chicago:20270125T180000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:effb10127ac7aa97818dd2f0dd01f39f@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4494,7 +4367,7 @@ SUMMARY:[FREE] Preparing For Great Sleep for You and Your Baby (SOUTH LOOP
  )
 DTSTART;TZID=America/Chicago:20270125T180000
 DTEND;TZID=America/Chicago:20270125T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d911d3810e481a8def80e35a5cff28c1@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -4524,7 +4397,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Story Time
 DTSTART;TZID=America/Chicago:20270126T093000
 DTEND;TZID=America/Chicago:20270126T100000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ddb4a3d8af2c3693ddb912f32e5840d2@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4552,7 +4425,7 @@ SUMMARY:[FREE] Newborn Care: First 48 Hours & Beyond- WEISSBLUTH PEDIATRIC
  S (NORTH…
 DTSTART;TZID=America/Chicago:20270126T180000
 DTEND;TZID=America/Chicago:20270126T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:703ae2f54be3767a389dd01b38d5e840@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -4583,7 +4456,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270127T000000
 DTEND;TZID=America/Chicago:20270128T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:cfdee3f263320257ef7cd2e47800ac07@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -4613,7 +4486,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270127T000000
 DTEND;TZID=America/Chicago:20270128T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:1521817dd42c3016b677f04b82c0fac9@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -4642,7 +4515,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270127T000000
 DTEND;TZID=America/Chicago:20270128T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:90ce8f499ed21be79eb9a2e0a51f4ac8@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -4673,7 +4546,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Illinois Free Wednesday
 DTSTART;TZID=America/Chicago:20270127T090000
 DTEND;TZID=America/Chicago:20270127T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:05cdd984ad575f4f556a20c50ead7820@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,adults,all_audiences
@@ -4698,7 +4571,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Computer Basics Class
 DTSTART;TZID=America/Chicago:20270127T110000
 DTEND;TZID=America/Chicago:20270127T120000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:263c5c56f8bc553c06d7f97a49c99cba@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4725,7 +4598,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] LEGO® Club
 DTSTART;TZID=America/Chicago:20270127T160000
 DTEND;TZID=America/Chicago:20270127T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f3e5f275e6f45e6a7e116a361d973030@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4755,7 +4628,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] 1\, 2\, 3 Book Club
 DTSTART;TZID=America/Chicago:20270127T160000
 DTEND;TZID=America/Chicago:20270127T170000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:b0ebae8c03d29c63a6da7640236f7d6e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4786,7 +4659,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] ​Pass the Control: Video Gaming
 DTSTART;TZID=America/Chicago:20270127T163000
 DTEND;TZID=America/Chicago:20270127T173000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:f9224b656fb6746751d016e697817fe8@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4811,7 +4684,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] The Artist's Studio at the Library
 DTSTART;TZID=America/Chicago:20270127T170000
 DTEND;TZID=America/Chicago:20270127T180000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:7d52f1f17d46dd6d9ef1fbb1b8fe5051@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4839,7 +4712,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] CPR and Infant Safety - WEISSBLUTH PEDIATRICS (SOUTH LOOP)
 DTSTART;TZID=America/Chicago:20270127T180000
 DTEND;TZID=America/Chicago:20270127T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:25cce90fbba2f1778dda936e1083dd79@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -4869,7 +4742,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270128T000000
 DTEND;TZID=America/Chicago:20270129T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:96387646ea3adb99ac73a549989c1b53@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -4899,7 +4772,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270128T000000
 DTEND;TZID=America/Chicago:20270129T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:da6385b301f50dbd54e73cfea383c76e@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -4928,7 +4801,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270128T000000
 DTEND;TZID=America/Chicago:20270129T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d7b3bafacfe585c3ec51ecec22cb3c48@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -4959,7 +4832,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Baby Bookworms
 DTSTART;TZID=America/Chicago:20270128T103000
 DTEND;TZID=America/Chicago:20270128T111500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:ecf6d200004adadc99f0309ddaee1861@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -4986,90 +4859,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Tales for Twos and Threes
-DTSTART;TZID=America/Chicago:20270128T103000
-DTEND;TZID=America/Chicago:20270128T111500
-DTSTAMP:20261231T160136Z
-UID:4fa20e9a2bc84b083865cb6be3cab181@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us on Thursday mornings for stories
- \, songs\, and rhymes followed by a simple craft and open play. For childr
- en 18 months to 5 years old with a caregiver.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa4
-LOCATION:Mayfair\, 4400 W. Lawrence Ave.\, Chicago\, IL 60630
-URL:https://chipublib.bibliocommons.com/events/6b33e643a31c88945d4a7aa4
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Tales for Twos and Threes
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Tales for Twos and Threes
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] Preschool Story Time and Play Group
-DTSTART;TZID=America/Chicago:20270128T103000
-DTEND;TZID=America/Chicago:20270128T113000
-DTSTAMP:20261231T160136Z
-UID:f82455d01cfbb93cdb050a6c347e3278@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 36-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and play acti
- vities. For children 3 to 5 and their caregivers . Lola Loves Stories\\n\
- \nMore info: https://chipublib.bibliocommons.com/events/6b33e6287825e56fab
- bfe03c
-LOCATION:Budlong Woods\, 5630 N. Lincoln Ave.\, Chicago\, IL 60659
-URL:https://chipublib.bibliocommons.com/events/6b33e6287825e56fabbfe03c
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Preschool Story Time and Play Group
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Preschool Story Time and Play Group
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FREE] LEGO® at the Library
-DTSTART;TZID=America/Chicago:20270128T160000
-DTEND;TZID=America/Chicago:20270128T170000
-DTSTAMP:20261231T160136Z
-UID:6d5bf702d664ba631aa9b21933c15313@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: STEM\\n\\nDo you like building different objects and maki
- ng your imagination come to life? If so\, drop in for some open play time 
- with our collection of LEGO bricks! Afterwards\, we will display your crea
- tion in the library. We supply the LEGO bricks\; you supply the imaginatio
- n! For kids 5 and up.\\n\\nMore info: https://chipublib.bibliocommons.com/
- events/6b33eca5a31c88945d4a7c02
-LOCATION:Edgewater\, 6000 N. Broadway St.\, Chicago\, IL 60660
-URL:https://chipublib.bibliocommons.com/events/6b33eca5a31c88945d4a7c02
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: LEGO® at the Library
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: LEGO® at the Library
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Crafternoon
 DTSTART;TZID=America/Chicago:20270128T163000
 DTEND;TZID=America/Chicago:20270128T173000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:550fecdf28479644f13f0583f9f9b5d1@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5094,7 +4887,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] CPR and Infant Safety - WEISSBLUTH PEDIATRICS (BUCKTOWN)
 DTSTART;TZID=America/Chicago:20270128T180000
 DTEND;TZID=America/Chicago:20270128T190000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:e158b70d2c8b052d374f425d8732a5d1@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -5124,7 +4917,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270129T000000
 DTEND;TZID=America/Chicago:20270130T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:dc1cb0d0d7131ac3860443429b26c1f5@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -5154,7 +4947,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270129T000000
 DTEND;TZID=America/Chicago:20270130T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:bc7152900a62512275a39d9adf3207cb@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -5183,7 +4976,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270129T000000
 DTEND;TZID=America/Chicago:20270130T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9fd72a384e201c604b8dea7faaeb5963@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -5211,29 +5004,28 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Book Builders
+SUMMARY:[FREE] Open Play Time
 DTSTART;TZID=America/Chicago:20270129T100000
 DTEND;TZID=America/Chicago:20270129T110000
-DTSTAMP:20261231T160136Z
-UID:feef9ee6dec262e546a28c71a33b7c3e@family-events-agent
+DTSTAMP:20270101T162525Z
+UID:6a3ccd7794f4b1e71c4a0fc7e6afc54e@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 18-60 m
- onths\\nCategory: Storytime\\n\\nJoin us for a 30-minute story time follow
- ed by 30 minutes of building play. For kids 2 to 5 and their families.\\n
- \\nMore info: https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945
- d4a7c0e
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33ecb4a31c88945d4a7c0e
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nJoin us for a drop-in open play time! W
+ e have fun\, educational toys and books available for self-directed play. 
+ For kids 0 to 5 with their caregivers.\\n\\nMore info: https://chipublib.b
+ ibliocommons.com/events/6b369234f78e139f78f97976
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369234f78e139f78f97976
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Book Builders
+DESCRIPTION:Tomorrow: Open Play Time
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Book Builders
+DESCRIPTION:In 2 hours: Open Play Time
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -5241,7 +5033,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Volcanos
 DTSTART;TZID=America/Chicago:20270129T140000
 DTEND;TZID=America/Chicago:20270129T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:1b1a22c5277fc65b9cc2b10ace12e253@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5267,7 +5059,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] National Puzzle Day Fun
 DTSTART;TZID=America/Chicago:20270129T140000
 DTEND;TZID=America/Chicago:20270129T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:79edcf0a692bada60b14862104026cd9@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5294,7 +5086,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Mini Mavericks - Child Enrichment Playdate (FREE)
 DTSTART;TZID=America/Chicago:20270129T084500
 DTEND;TZID=America/Chicago:20270129T101500
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:b24688cf6ad2dd53d831dbcecd1acb6a@family-events-agent
 SEQUENCE:0
 CATEGORIES:family,community,kids
@@ -5319,40 +5111,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Pokémon Club
-DTSTART;TZID=America/Chicago:20270129T150000
-DTEND;TZID=America/Chicago:20270129T163000
-DTSTAMP:20261231T160136Z
-UID:65e98493983d04f6e48038713a06e57e@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Arts & Crafts\\n\\nJoin Miss Taylor and your fellow train
- ers for an afternoon of everything Pokémon! Each week we have a themed cr
- aft or activity and time to battle. Learn how to play the tabletop card ga
- me (TCG) and put your trainer skills to the test! Materials are provided\,
-  no cards necessary! Please note: No personal trading cards are allowed . 
- Trainers will be notified if/when personal cards are welcome. For ages 6 a
- nd up.\\n\\nMore info: https://chipublib.bibliocommons.com/events/6b33e7f4
- e81fb69af221bee0
-LOCATION:Little Italy\, 1336 W. Taylor St.\, Chicago\, IL 60607
-URL:https://chipublib.bibliocommons.com/events/6b33e7f4e81fb69af221bee0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Pokémon Club
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Pokémon Club
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Decorate a Mini Treasure Chest
 DTSTART;TZID=America/Chicago:20270129T153000
 DTEND;TZID=America/Chicago:20270129T163000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:d59a3e0cf7975ba17038183820fe56bc@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5376,10 +5138,35 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FREE] Mini Building Challenges
+DTSTART;TZID=America/Chicago:20270129T160000
+DTEND;TZID=America/Chicago:20270129T164500
+DTSTAMP:20270101T162525Z
+UID:dfbc9306a0e8bbbaa6d62a3b0dc368ce@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: Storytime\\n\\nDrop in and use your imagination to build 
+ different challenges. For ages 6 to 13.\\n\\nMore info: https://chipublib.
+ bibliocommons.com/events/6b369267001b97a7ed2f6be2
+LOCATION:North Austin\, 5724 W. North Ave.\, Chicago\, IL 60639
+URL:https://chipublib.bibliocommons.com/events/6b369267001b97a7ed2f6be2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Mini Building Challenges
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Mini Building Challenges
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dozin' with the Dinos
 DTSTART;TZID=America/Chicago:20270129T180000
 DTEND;TZID=America/Chicago:20270130T090000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:065d0fd4e4e2959acc37118f71dd49b8@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,science,family,families,kids_families
@@ -5416,7 +5203,7 @@ BEGIN:VEVENT
 SUMMARY:Cardboard Lab (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270130T000000
 DTEND;TZID=America/Chicago:20270131T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:c6e8fed7ee45de910e9b6576c21e130a@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
@@ -5446,7 +5233,7 @@ BEGIN:VEVENT
 SUMMARY:Light and Shadows
 DTSTART;TZID=America/Chicago:20270130T000000
 DTEND;TZID=America/Chicago:20270131T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:54cf1386d085f473db495f52083309d3@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
@@ -5475,7 +5262,7 @@ BEGIN:VEVENT
 SUMMARY:Painting Studio (Hourly Programming)
 DTSTART;TZID=America/Chicago:20270130T000000
 DTEND;TZID=America/Chicago:20270131T000000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:22e2e40823c552a0aa2bd4bea60dc0c7@family-events-agent
 SEQUENCE:0
 CATEGORIES:museum,children,play,toddler,family,Art-Studio
@@ -5503,36 +5290,10 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FREE] Family Story Time
-DTSTART;TZID=America/Chicago:20270130T100000
-DTEND;TZID=America/Chicago:20270130T103000
-DTSTAMP:20261231T160136Z
-UID:6353973237ba800636cd4cf22bb9b5ab@family-events-agent
-SEQUENCE:0
-CATEGORIES:storytime,library,baby,toddler,reading
-DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
- nths\\nCategory: Storytime\\n\\nJoin us for stories\, songs and fun for th
- e family! For kids 0 to 5 and their families.\\n\\nMore info: https://chip
- ublib.bibliocommons.com/events/6b33e8185681ad9469c0efbb
-LOCATION:Harold Washington Library Center\, 400 S. State St.\, Chicago\, I
- L 60605
-URL:https://chipublib.bibliocommons.com/events/6b33e8185681ad9469c0efbb
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Family Story Time
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 2 hours: Family Story Time
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[FREE] Saturday Stories and Crafts
 DTSTART;TZID=America/Chicago:20270130T103000
 DTEND;TZID=America/Chicago:20270130T113000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:9db3e0948dde202ec7ee7f162696d385@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5558,7 +5319,7 @@ BEGIN:VEVENT
 SUMMARY:[FREE] Family Fun: Lunar New Year Dragon Puppet
 DTSTART;TZID=America/Chicago:20270130T140000
 DTEND;TZID=America/Chicago:20270130T150000
-DTSTAMP:20261231T160136Z
+DTSTAMP:20270101T162525Z
 UID:cdfcf3e246e4d7532df4266db9f2acdd@family-events-agent
 SEQUENCE:0
 CATEGORIES:storytime,library,baby,toddler,reading
@@ -5580,6 +5341,122 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:In 2 hours: Family Fun: Lunar New Year Dragon Puppet
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FREE] LEGO® Club
+DTSTART;TZID=America/Chicago:20270130T140000
+DTEND;TZID=America/Chicago:20270130T150000
+DTSTAMP:20270101T162525Z
+UID:1fd3630591697c83356400e869cbc449@family-events-agent
+SEQUENCE:0
+CATEGORIES:storytime,library,baby,toddler,reading
+DESCRIPTION:Organizer: Chicago Public Library\\nCost: free\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nBuild your own design or try out a design chall
+ enge. We supply the LEGO® bricks\; you supply the imagination! For famili
+ es with kids 6 and up.\\n\\nMore info: https://chipublib.bibliocommons.com
+ /events/6b3690bcf78e139f78f978fa
+LOCATION:Douglass\, 3353 W. 13th St.\, Chicago\, IL 60623
+URL:https://chipublib.bibliocommons.com/events/6b3690bcf78e139f78f978fa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: LEGO® Club
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: LEGO® Club
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cardboard Lab (Hourly Programming)
+DTSTART;TZID=America/Chicago:20270131T000000
+DTEND;TZID=America/Chicago:20270201T000000
+DTSTAMP:20270101T162525Z
+UID:217223e2f502c9acfb71c56e5e507008@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,children,play,toddler,family,Tinkering-Lab
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: STEM\\n\\nWhat can you create using cardboard? Can you ma
+ ke it strong? Soft? Smooth or bumpy? Explore cardboard like an engineer! C
+ ardboard Lab is sponsored by Chompshop. Ages 2 and up Workshop Times Wedne
+ sday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sunday: 10:30\,
+  11:30\, 12:30\, 1:30\, 2:30\, 3:30 Closed Mondays Space is limited in Art
+  Studio and Tinkering Lab. Free passes are available 1 hour before \\n\\nM
+ ore info: https://www.chicagochildrensmuseum.org/program-calendar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Cardboard Lab (Hourly Programming)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Cardboard Lab (Hourly Programming)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Light and Shadows
+DTSTART;TZID=America/Chicago:20270131T000000
+DTEND;TZID=America/Chicago:20270201T000000
+DTSTAMP:20270101T162525Z
+UID:21d3acc15dfb4fca75f1ec858a6cae48@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,children,play,toddler,family,Pritzker-Playspace
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nDiscover the wonder of light and shadow
+ ! Little ones are invited to shine\, reflect\, layer\, and explore how lig
+ ht transforms the world around them. Through hands-on play\, children can 
+ slow down\, look closely\, experiment\, and make surprising discoveries wh
+ ile building curiosity and early science skills.\\n\\nMore info: https://w
+ ww.chicagochildrensmuseum.org/program-calendar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Light and Shadows
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Light and Shadows
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Painting Studio (Hourly Programming)
+DTSTART;TZID=America/Chicago:20270131T000000
+DTEND;TZID=America/Chicago:20270201T000000
+DTSTAMP:20270101T162525Z
+UID:771e003df194a59cd98e338aa895650c@family-events-agent
+SEQUENCE:0
+CATEGORIES:museum,children,play,toddler,family,Art-Studio
+DESCRIPTION:Organizer: Chicago Children's Museum - Program Calendar\\nCost
+ : paid admission (free first Sunday for Chicago residents)\\nAges: 0-60 mo
+ nths\\nCategory: Play & Games\\n\\nExplore different painting methods in t
+ his workshop for all ages. Paint anything from large-scale collaborative w
+ orks to mini masterpieces you can take home!  All Ages Workshop Times Mo
+ nday\, Wednesday\, Thursday: 10:30\, 11:30\, 12:30 Friday\, Saturday\, Sun
+ day: 10:30\, 11:30\, 12:30\, 1:30\, 2:30\, 3:30 Space is limited in Art St
+ udio\, Pritzker Playspace\, and Tinkering Lab. Free passes are available 1
+  hour \\n\\nMore info: https://www.chicagochildrensmuseum.org/program-cale
+ ndar
+LOCATION:Chicago Children's Museum\, 700 E Grand Ave\, Chicago\, IL 60611
+URL:https://www.chicagochildrensmuseum.org/program-calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Painting Studio (Hourly Programming)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 hours: Painting Studio (Hourly Programming)
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
